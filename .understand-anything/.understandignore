@@ -1,0 +1,30 @@
+# Generated for understand-anything analysis.
+# Keep the project-specific app surface and skip bulky vendored/collected assets.
+
+.git/
+.venv/
+__pycache__/
+*.pyc
+db.sqlite3
+
+# Collected or third-party static assets
+assets/admin/
+assets/rest_framework/
+assets/plugins/
+static/admin/
+static/rest_framework/
+static/plugins/
+
+# Binary/media assets
+*.eot
+*.ttf
+*.woff
+*.woff2
+*.svg
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.ico
+*.xlsx
+

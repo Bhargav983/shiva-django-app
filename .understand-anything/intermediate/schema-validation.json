@@ -1,0 +1,4273 @@
+{
+  "success": true,
+  "data": {
+    "version": "1.0.0",
+    "project": {
+      "name": "djangoApp",
+      "languages": [
+        "CSS",
+        "HTML",
+        "INI",
+        "JavaScript",
+        "PowerShell",
+        "Python",
+        "Text",
+        "XML"
+      ],
+      "frameworks": [
+        "Django",
+        "Django REST Framework",
+        "Django Channels",
+        "Daphne",
+        "Whitenoise",
+        "OpenPyXL"
+      ],
+      "description": "Django and Django REST Framework application for account/product data import, daily collection reporting, agent/admin management, subscriptions, and Channels websocket updates.",
+      "analyzedAt": "2026-06-30T15:33:57.721Z",
+      "gitCommitHash": "workspace-no-git"
+    },
+    "nodes": [
+      {
+        "id": "resource:Text.dat",
+        "type": "resource",
+        "name": "Text.dat",
+        "filePath": "Text.dat",
+        "summary": "Sample or working data file Text.dat used by import/export flows.",
+        "tags": [
+          "data"
+        ],
+        "complexity": "moderate",
+        "language": "Text",
+        "sizeLines": 32
+      },
+      {
+        "id": "resource:Text.txt",
+        "type": "resource",
+        "name": "Text.txt",
+        "filePath": "Text.txt",
+        "summary": "Sample or working data file Text.txt used by import/export flows.",
+        "tags": [
+          "data"
+        ],
+        "complexity": "moderate",
+        "language": "Text",
+        "sizeLines": 32
+      },
+      {
+        "id": "file:api/__init__.py",
+        "type": "file",
+        "name": "api/__init__.py",
+        "filePath": "api/__init__.py",
+        "summary": "Python project file api/__init__.py.",
+        "tags": [
+          "api"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 0
+      },
+      {
+        "id": "file:api/admin.py",
+        "type": "file",
+        "name": "api/admin.py",
+        "filePath": "api/admin.py",
+        "summary": "Python project file api/admin.py.",
+        "tags": [
+          "api"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 15
+      },
+      {
+        "id": "file:api/apps.py",
+        "type": "file",
+        "name": "api/apps.py",
+        "filePath": "api/apps.py",
+        "summary": "Python project file api/apps.py.",
+        "tags": [
+          "api"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 10
+      },
+      {
+        "id": "file:api/consumers.py",
+        "type": "file",
+        "name": "api/consumers.py",
+        "filePath": "api/consumers.py",
+        "summary": "Channels websocket consumer that joins an agent update group and emits JSON update events.",
+        "tags": [
+          "api"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 24
+      },
+      {
+        "id": "file:api/migrations/0001_initial.py",
+        "type": "file",
+        "name": "api/migrations/0001_initial.py",
+        "filePath": "api/migrations/0001_initial.py",
+        "summary": "Python project file api/migrations/0001_initial.py.",
+        "tags": [
+          "api",
+          "migration"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 100
+      },
+      {
+        "id": "file:api/migrations/0002_alter_agent_date_joined_alter_agent_license_end_date.py",
+        "type": "file",
+        "name": "api/migrations/0002_alter_agent_date_joined_alter_agent_license_end_date.py",
+        "filePath": "api/migrations/0002_alter_agent_date_joined_alter_agent_license_end_date.py",
+        "summary": "Python project file api/migrations/0002_alter_agent_date_joined_alter_agent_license_end_date.py.",
+        "tags": [
+          "api",
+          "migration"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 24
+      },
+      {
+        "id": "file:api/migrations/0003_agent_subscription_date_subscriptionhistory.py",
+        "type": "file",
+        "name": "api/migrations/0003_agent_subscription_date_subscriptionhistory.py",
+        "filePath": "api/migrations/0003_agent_subscription_date_subscriptionhistory.py",
+        "summary": "Python project file api/migrations/0003_agent_subscription_date_subscriptionhistory.py.",
+        "tags": [
+          "api",
+          "migration"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 31
+      },
+      {
+        "id": "file:api/migrations/__init__.py",
+        "type": "file",
+        "name": "api/migrations/__init__.py",
+        "filePath": "api/migrations/__init__.py",
+        "summary": "Python project file api/migrations/__init__.py.",
+        "tags": [
+          "api",
+          "migration"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 0
+      },
+      {
+        "id": "file:api/models.py",
+        "type": "file",
+        "name": "api/models.py",
+        "filePath": "api/models.py",
+        "summary": "Domain model definitions for accounts, saved collection rows, daily reports, agents, chat messages, admin users, and subscription history.",
+        "tags": [
+          "api"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 111
+      },
+      {
+        "id": "file:api/routing.py",
+        "type": "file",
+        "name": "api/routing.py",
+        "filePath": "api/routing.py",
+        "summary": "Channels websocket route table exposing ws/agents/ to AgentConsumer.",
+        "tags": [
+          "api"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 7
+      },
+      {
+        "id": "file:api/serializers.py",
+        "type": "file",
+        "name": "api/serializers.py",
+        "filePath": "api/serializers.py",
+        "summary": "Django REST Framework serializers for account, collection, report, agent, chat, and latest-account response data.",
+        "tags": [
+          "api"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 50
+      },
+      {
+        "id": "file:api/task.py",
+        "type": "file",
+        "name": "api/task.py",
+        "filePath": "api/task.py",
+        "summary": "Python project file api/task.py.",
+        "tags": [
+          "api"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 61
+      },
+      {
+        "id": "document:api/templates/admindashboard.html",
+        "type": "document",
+        "name": "api/templates/admindashboard.html",
+        "filePath": "api/templates/admindashboard.html",
+        "summary": "Django template for the admindashboard page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 52
+      },
+      {
+        "id": "document:api/templates/adminlogin.html",
+        "type": "document",
+        "name": "api/templates/adminlogin.html",
+        "filePath": "api/templates/adminlogin.html",
+        "summary": "Django template for the adminlogin page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 55
+      },
+      {
+        "id": "document:api/templates/agentdata.html",
+        "type": "document",
+        "name": "api/templates/agentdata.html",
+        "filePath": "api/templates/agentdata.html",
+        "summary": "Django template for the agentdata page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 168
+      },
+      {
+        "id": "document:api/templates/agents.html",
+        "type": "document",
+        "name": "api/templates/agents.html",
+        "filePath": "api/templates/agents.html",
+        "summary": "Django template for the agents page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 330
+      },
+      {
+        "id": "document:api/templates/dataview.html",
+        "type": "document",
+        "name": "api/templates/dataview.html",
+        "filePath": "api/templates/dataview.html",
+        "summary": "Django template for the dataview page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 1
+      },
+      {
+        "id": "document:api/templates/downloadExcel.html",
+        "type": "document",
+        "name": "api/templates/downloadExcel.html",
+        "filePath": "api/templates/downloadExcel.html",
+        "summary": "Django template for the downloadExcel page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 44
+      },
+      {
+        "id": "document:api/templates/index.html",
+        "type": "document",
+        "name": "api/templates/index.html",
+        "filePath": "api/templates/index.html",
+        "summary": "Django template for the index page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 190
+      },
+      {
+        "id": "document:api/templates/login.html",
+        "type": "document",
+        "name": "api/templates/login.html",
+        "filePath": "api/templates/login.html",
+        "summary": "Django template for the login page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 235
+      },
+      {
+        "id": "document:api/templates/navbar.html",
+        "type": "document",
+        "name": "api/templates/navbar.html",
+        "filePath": "api/templates/navbar.html",
+        "summary": "Django template for the navbar page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 53
+      },
+      {
+        "id": "document:api/templates/noticeboard.html",
+        "type": "document",
+        "name": "api/templates/noticeboard.html",
+        "filePath": "api/templates/noticeboard.html",
+        "summary": "Django template for the noticeboard page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 16
+      },
+      {
+        "id": "document:api/templates/privacypolicy.html",
+        "type": "document",
+        "name": "api/templates/privacypolicy.html",
+        "filePath": "api/templates/privacypolicy.html",
+        "summary": "Django template for the privacypolicy page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 145
+      },
+      {
+        "id": "document:api/templates/readData.html",
+        "type": "document",
+        "name": "api/templates/readData.html",
+        "filePath": "api/templates/readData.html",
+        "summary": "Django template for the readData page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 10
+      },
+      {
+        "id": "document:api/templates/register.html",
+        "type": "document",
+        "name": "api/templates/register.html",
+        "filePath": "api/templates/register.html",
+        "summary": "Django template for the register page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 197
+      },
+      {
+        "id": "document:api/templates/registration.html",
+        "type": "document",
+        "name": "api/templates/registration.html",
+        "filePath": "api/templates/registration.html",
+        "summary": "Django template for the registration page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 64
+      },
+      {
+        "id": "document:api/templates/registrationFailure.html",
+        "type": "document",
+        "name": "api/templates/registrationFailure.html",
+        "filePath": "api/templates/registrationFailure.html",
+        "summary": "Django template for the registrationFailure page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 1
+      },
+      {
+        "id": "document:api/templates/registrationResult.html",
+        "type": "document",
+        "name": "api/templates/registrationResult.html",
+        "filePath": "api/templates/registrationResult.html",
+        "summary": "Django template for the registrationResult page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 3
+      },
+      {
+        "id": "document:api/templates/saveRecieved.html",
+        "type": "document",
+        "name": "api/templates/saveRecieved.html",
+        "filePath": "api/templates/saveRecieved.html",
+        "summary": "Django template for the saveRecieved page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 89
+      },
+      {
+        "id": "document:api/templates/uploadDat.html",
+        "type": "document",
+        "name": "api/templates/uploadDat.html",
+        "filePath": "api/templates/uploadDat.html",
+        "summary": "Django template for the uploadDat page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 18
+      },
+      {
+        "id": "document:api/templates/uploadExcel.html",
+        "type": "document",
+        "name": "api/templates/uploadExcel.html",
+        "filePath": "api/templates/uploadExcel.html",
+        "summary": "Django template for the uploadExcel page or partial.",
+        "tags": [
+          "api",
+          "template"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 40
+      },
+      {
+        "id": "file:api/tests.py",
+        "type": "file",
+        "name": "api/tests.py",
+        "filePath": "api/tests.py",
+        "summary": "Python project file api/tests.py.",
+        "tags": [
+          "api"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 4
+      },
+      {
+        "id": "file:api/urls.py",
+        "type": "file",
+        "name": "api/urls.py",
+        "filePath": "api/urls.py",
+        "summary": "Application route table mapping REST endpoints and page URLs to api.views handlers and class-based API views.",
+        "tags": [
+          "api"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 75
+      },
+      {
+        "id": "file:api/views.py",
+        "type": "file",
+        "name": "api/views.py",
+        "filePath": "api/views.py",
+        "summary": "Main request-handling module with DRF endpoints, HTML page views, file upload/import flows, admin login/dashboard flows, and agent subscription actions.",
+        "tags": [
+          "api"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 1762
+      },
+      {
+        "id": "resource:assets/js/about.js",
+        "type": "resource",
+        "name": "assets/js/about.js",
+        "filePath": "assets/js/about.js",
+        "summary": "First-party browser script for about interactions.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "JavaScript",
+        "sizeLines": 223
+      },
+      {
+        "id": "resource:assets/js/contact.js",
+        "type": "resource",
+        "name": "assets/js/contact.js",
+        "filePath": "assets/js/contact.js",
+        "summary": "First-party browser script for contact interactions.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "JavaScript",
+        "sizeLines": 221
+      },
+      {
+        "id": "resource:assets/js/custom.js",
+        "type": "resource",
+        "name": "assets/js/custom.js",
+        "filePath": "assets/js/custom.js",
+        "summary": "First-party browser script for custom interactions.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "JavaScript",
+        "sizeLines": 274
+      },
+      {
+        "id": "resource:assets/js/destinations.js",
+        "type": "resource",
+        "name": "assets/js/destinations.js",
+        "filePath": "assets/js/destinations.js",
+        "summary": "First-party browser script for destinations interactions.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "JavaScript",
+        "sizeLines": 212
+      },
+      {
+        "id": "resource:assets/js/elements.js",
+        "type": "resource",
+        "name": "assets/js/elements.js",
+        "filePath": "assets/js/elements.js",
+        "summary": "First-party browser script for elements interactions.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "JavaScript",
+        "sizeLines": 391
+      },
+      {
+        "id": "resource:assets/js/jquery-3.2.1.min.js",
+        "type": "resource",
+        "name": "assets/js/jquery-3.2.1.min.js",
+        "filePath": "assets/js/jquery-3.2.1.min.js",
+        "summary": "First-party browser script for jquery-3.2.1.min interactions.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "JavaScript",
+        "sizeLines": 5
+      },
+      {
+        "id": "resource:assets/js/news.js",
+        "type": "resource",
+        "name": "assets/js/news.js",
+        "filePath": "assets/js/news.js",
+        "summary": "First-party browser script for news interactions.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "JavaScript",
+        "sizeLines": 164
+      },
+      {
+        "id": "resource:assets/styles/about.css",
+        "type": "resource",
+        "name": "assets/styles/about.css",
+        "filePath": "assets/styles/about.css",
+        "summary": "First-party stylesheet for about layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 1151
+      },
+      {
+        "id": "resource:assets/styles/about_responsive.css",
+        "type": "resource",
+        "name": "assets/styles/about_responsive.css",
+        "filePath": "assets/styles/about_responsive.css",
+        "summary": "First-party stylesheet for about_responsive layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 370
+      },
+      {
+        "id": "resource:assets/styles/bootstrap4/bootstrap.min.css",
+        "type": "resource",
+        "name": "assets/styles/bootstrap4/bootstrap.min.css",
+        "filePath": "assets/styles/bootstrap4/bootstrap.min.css",
+        "summary": "First-party stylesheet for bootstrap.min layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 7
+      },
+      {
+        "id": "resource:assets/styles/bootstrap4/bootstrap.min.js",
+        "type": "resource",
+        "name": "assets/styles/bootstrap4/bootstrap.min.js",
+        "filePath": "assets/styles/bootstrap4/bootstrap.min.js",
+        "summary": "First-party browser script for bootstrap.min interactions.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "JavaScript",
+        "sizeLines": 7
+      },
+      {
+        "id": "resource:assets/styles/bootstrap4/popper.js",
+        "type": "resource",
+        "name": "assets/styles/bootstrap4/popper.js",
+        "filePath": "assets/styles/bootstrap4/popper.js",
+        "summary": "First-party browser script for popper interactions.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "JavaScript",
+        "sizeLines": 2449
+      },
+      {
+        "id": "resource:assets/styles/contact.css",
+        "type": "resource",
+        "name": "assets/styles/contact.css",
+        "filePath": "assets/styles/contact.css",
+        "summary": "First-party stylesheet for contact layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 1089
+      },
+      {
+        "id": "resource:assets/styles/contact_responsive.css",
+        "type": "resource",
+        "name": "assets/styles/contact_responsive.css",
+        "filePath": "assets/styles/contact_responsive.css",
+        "summary": "First-party stylesheet for contact_responsive layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 370
+      },
+      {
+        "id": "resource:assets/styles/destinations.css",
+        "type": "resource",
+        "name": "assets/styles/destinations.css",
+        "filePath": "assets/styles/destinations.css",
+        "summary": "First-party stylesheet for destinations layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 1185
+      },
+      {
+        "id": "resource:assets/styles/destinations_responsive.css",
+        "type": "resource",
+        "name": "assets/styles/destinations_responsive.css",
+        "filePath": "assets/styles/destinations_responsive.css",
+        "summary": "First-party stylesheet for destinations_responsive layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 355
+      },
+      {
+        "id": "resource:assets/styles/elements.css",
+        "type": "resource",
+        "name": "assets/styles/elements.css",
+        "filePath": "assets/styles/elements.css",
+        "summary": "First-party stylesheet for elements layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 1378
+      },
+      {
+        "id": "resource:assets/styles/elements_responsive.css",
+        "type": "resource",
+        "name": "assets/styles/elements_responsive.css",
+        "filePath": "assets/styles/elements_responsive.css",
+        "summary": "First-party stylesheet for elements_responsive layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 360
+      },
+      {
+        "id": "resource:assets/styles/main_styles.css",
+        "type": "resource",
+        "name": "assets/styles/main_styles.css",
+        "filePath": "assets/styles/main_styles.css",
+        "summary": "First-party stylesheet for main_styles layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 1364
+      },
+      {
+        "id": "resource:assets/styles/news.css",
+        "type": "resource",
+        "name": "assets/styles/news.css",
+        "filePath": "assets/styles/news.css",
+        "summary": "First-party stylesheet for news layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 1285
+      },
+      {
+        "id": "resource:assets/styles/news_responsive.css",
+        "type": "resource",
+        "name": "assets/styles/news_responsive.css",
+        "filePath": "assets/styles/news_responsive.css",
+        "summary": "First-party stylesheet for news_responsive layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 352
+      },
+      {
+        "id": "resource:assets/styles/responsive.css",
+        "type": "resource",
+        "name": "assets/styles/responsive.css",
+        "filePath": "assets/styles/responsive.css",
+        "summary": "First-party stylesheet for responsive layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 419
+      },
+      {
+        "id": "resource:dat.txt",
+        "type": "resource",
+        "name": "dat.txt",
+        "filePath": "dat.txt",
+        "summary": "Sample or working data file dat.txt used by import/export flows.",
+        "tags": [
+          "data"
+        ],
+        "complexity": "moderate",
+        "language": "Text",
+        "sizeLines": 357
+      },
+      {
+        "id": "document:dataview.html",
+        "type": "document",
+        "name": "dataview.html",
+        "filePath": "dataview.html",
+        "summary": "Django template for the dataview page or partial.",
+        "tags": [
+          "markup"
+        ],
+        "complexity": "moderate",
+        "language": "HTML",
+        "sizeLines": 1
+      },
+      {
+        "id": "file:manage.py",
+        "type": "file",
+        "name": "manage.py",
+        "filePath": "manage.py",
+        "summary": "Django command-line entry point that selects product_api.settings and delegates to Django management.",
+        "tags": [
+          "code"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 23
+      },
+      {
+        "id": "resource:name.txt",
+        "type": "resource",
+        "name": "name.txt",
+        "filePath": "name.txt",
+        "summary": "Sample or working data file name.txt used by import/export flows.",
+        "tags": [
+          "data"
+        ],
+        "complexity": "moderate",
+        "language": "Text",
+        "sizeLines": 303
+      },
+      {
+        "id": "resource:name1.txt",
+        "type": "resource",
+        "name": "name1.txt",
+        "filePath": "name1.txt",
+        "summary": "Sample or working data file name1.txt used by import/export flows.",
+        "tags": [
+          "data"
+        ],
+        "complexity": "moderate",
+        "language": "Text",
+        "sizeLines": 357
+      },
+      {
+        "id": "config:newrelic.ini",
+        "type": "config",
+        "name": "newrelic.ini",
+        "filePath": "newrelic.ini",
+        "summary": "Deployment/runtime configuration file newrelic.ini.",
+        "tags": [
+          "config"
+        ],
+        "complexity": "moderate",
+        "language": "INI",
+        "sizeLines": 259
+      },
+      {
+        "id": "file:product_api/__init__.py",
+        "type": "file",
+        "name": "product_api/__init__.py",
+        "filePath": "product_api/__init__.py",
+        "summary": "Python project file product_api/__init__.py.",
+        "tags": [
+          "project-config"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 0
+      },
+      {
+        "id": "file:product_api/asgi.py",
+        "type": "file",
+        "name": "product_api/asgi.py",
+        "filePath": "product_api/asgi.py",
+        "summary": "ASGI application wiring HTTP handling and Channels websocket routing through api.routing.",
+        "tags": [
+          "project-config"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 32
+      },
+      {
+        "id": "file:product_api/settings.py",
+        "type": "file",
+        "name": "product_api/settings.py",
+        "filePath": "product_api/settings.py",
+        "summary": "Django settings module configuring installed apps, REST framework, Channels, CORS, Whitenoise, SQLite, templates, and static assets.",
+        "tags": [
+          "project-config"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 191
+      },
+      {
+        "id": "file:product_api/urls.py",
+        "type": "file",
+        "name": "product_api/urls.py",
+        "filePath": "product_api/urls.py",
+        "summary": "Project URL router that exposes Django admin and includes the api app routes at the site root.",
+        "tags": [
+          "project-config"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 24
+      },
+      {
+        "id": "file:product_api/wsgi.py",
+        "type": "file",
+        "name": "product_api/wsgi.py",
+        "filePath": "product_api/wsgi.py",
+        "summary": "WSGI application entry point for synchronous Django deployments.",
+        "tags": [
+          "project-config"
+        ],
+        "complexity": "moderate",
+        "language": "Python",
+        "sizeLines": 17
+      },
+      {
+        "id": "config:requirements.txt",
+        "type": "config",
+        "name": "requirements.txt",
+        "filePath": "requirements.txt",
+        "summary": "Pinned Python dependency list for Django, DRF, Channels, Daphne, Whitenoise, CORS, Redis, OpenPyXL, requests, and related packages.",
+        "tags": [
+          "dependencies"
+        ],
+        "complexity": "moderate",
+        "language": "Text",
+        "sizeLines": 50
+      },
+      {
+        "id": "pipeline:start-app.ps1",
+        "type": "pipeline",
+        "name": "start-app.ps1",
+        "filePath": "start-app.ps1",
+        "summary": "PowerShell helper script for launching start-app.",
+        "tags": [
+          "script"
+        ],
+        "complexity": "moderate",
+        "language": "PowerShell",
+        "sizeLines": 49
+      },
+      {
+        "id": "pipeline:start-product-api.ps1",
+        "type": "pipeline",
+        "name": "start-product-api.ps1",
+        "filePath": "start-product-api.ps1",
+        "summary": "PowerShell helper script for launching start-product-api.",
+        "tags": [
+          "script"
+        ],
+        "complexity": "moderate",
+        "language": "PowerShell",
+        "sizeLines": 15
+      },
+      {
+        "id": "resource:static/styles/about.css",
+        "type": "resource",
+        "name": "static/styles/about.css",
+        "filePath": "static/styles/about.css",
+        "summary": "First-party stylesheet for about layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 1151
+      },
+      {
+        "id": "resource:static/styles/about_responsive.css",
+        "type": "resource",
+        "name": "static/styles/about_responsive.css",
+        "filePath": "static/styles/about_responsive.css",
+        "summary": "First-party stylesheet for about_responsive layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 370
+      },
+      {
+        "id": "resource:static/styles/bootstrap4/bootstrap.min.css",
+        "type": "resource",
+        "name": "static/styles/bootstrap4/bootstrap.min.css",
+        "filePath": "static/styles/bootstrap4/bootstrap.min.css",
+        "summary": "First-party stylesheet for bootstrap.min layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 7
+      },
+      {
+        "id": "resource:static/styles/bootstrap4/bootstrap.min.js",
+        "type": "resource",
+        "name": "static/styles/bootstrap4/bootstrap.min.js",
+        "filePath": "static/styles/bootstrap4/bootstrap.min.js",
+        "summary": "First-party browser script for bootstrap.min interactions.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "JavaScript",
+        "sizeLines": 7
+      },
+      {
+        "id": "resource:static/styles/bootstrap4/popper.js",
+        "type": "resource",
+        "name": "static/styles/bootstrap4/popper.js",
+        "filePath": "static/styles/bootstrap4/popper.js",
+        "summary": "First-party browser script for popper interactions.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "JavaScript",
+        "sizeLines": 2449
+      },
+      {
+        "id": "resource:static/styles/contact.css",
+        "type": "resource",
+        "name": "static/styles/contact.css",
+        "filePath": "static/styles/contact.css",
+        "summary": "First-party stylesheet for contact layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 1089
+      },
+      {
+        "id": "resource:static/styles/contact_responsive.css",
+        "type": "resource",
+        "name": "static/styles/contact_responsive.css",
+        "filePath": "static/styles/contact_responsive.css",
+        "summary": "First-party stylesheet for contact_responsive layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 370
+      },
+      {
+        "id": "resource:static/styles/destinations.css",
+        "type": "resource",
+        "name": "static/styles/destinations.css",
+        "filePath": "static/styles/destinations.css",
+        "summary": "First-party stylesheet for destinations layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 1185
+      },
+      {
+        "id": "resource:static/styles/destinations_responsive.css",
+        "type": "resource",
+        "name": "static/styles/destinations_responsive.css",
+        "filePath": "static/styles/destinations_responsive.css",
+        "summary": "First-party stylesheet for destinations_responsive layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 355
+      },
+      {
+        "id": "resource:static/styles/elements.css",
+        "type": "resource",
+        "name": "static/styles/elements.css",
+        "filePath": "static/styles/elements.css",
+        "summary": "First-party stylesheet for elements layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 1378
+      },
+      {
+        "id": "resource:static/styles/elements_responsive.css",
+        "type": "resource",
+        "name": "static/styles/elements_responsive.css",
+        "filePath": "static/styles/elements_responsive.css",
+        "summary": "First-party stylesheet for elements_responsive layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 360
+      },
+      {
+        "id": "resource:static/styles/main_styles.css",
+        "type": "resource",
+        "name": "static/styles/main_styles.css",
+        "filePath": "static/styles/main_styles.css",
+        "summary": "First-party stylesheet for main_styles layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 1364
+      },
+      {
+        "id": "resource:static/styles/news.css",
+        "type": "resource",
+        "name": "static/styles/news.css",
+        "filePath": "static/styles/news.css",
+        "summary": "First-party stylesheet for news layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 1285
+      },
+      {
+        "id": "resource:static/styles/news_responsive.css",
+        "type": "resource",
+        "name": "static/styles/news_responsive.css",
+        "filePath": "static/styles/news_responsive.css",
+        "summary": "First-party stylesheet for news_responsive layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 352
+      },
+      {
+        "id": "resource:static/styles/responsive.css",
+        "type": "resource",
+        "name": "static/styles/responsive.css",
+        "filePath": "static/styles/responsive.css",
+        "summary": "First-party stylesheet for responsive layout and presentation.",
+        "tags": [
+          "static"
+        ],
+        "complexity": "moderate",
+        "language": "CSS",
+        "sizeLines": 419
+      },
+      {
+        "id": "resource:text1.txt",
+        "type": "resource",
+        "name": "text1.txt",
+        "filePath": "text1.txt",
+        "summary": "Sample or working data file text1.txt used by import/export flows.",
+        "tags": [
+          "data"
+        ],
+        "complexity": "moderate",
+        "language": "Text",
+        "sizeLines": 303
+      },
+      {
+        "id": "config:web.config",
+        "type": "config",
+        "name": "web.config",
+        "filePath": "web.config",
+        "summary": "Deployment/runtime configuration file web.config.",
+        "tags": [
+          "config"
+        ],
+        "complexity": "moderate",
+        "language": "XML",
+        "sizeLines": 14
+      },
+      {
+        "id": "class:api/apps.py:ApiConfig",
+        "type": "class",
+        "name": "ApiConfig",
+        "filePath": "api/apps.py",
+        "summary": "Class ApiConfig defined in api/apps.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/consumers.py:AgentConsumer",
+        "type": "class",
+        "name": "AgentConsumer",
+        "filePath": "api/consumers.py",
+        "summary": "Class AgentConsumer defined in api/consumers.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/migrations/0001_initial.py:Migration",
+        "type": "class",
+        "name": "Migration",
+        "filePath": "api/migrations/0001_initial.py",
+        "summary": "Class Migration defined in api/migrations/0001_initial.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/migrations/0002_alter_agent_date_joined_alter_agent_license_end_date.py:Migration",
+        "type": "class",
+        "name": "Migration",
+        "filePath": "api/migrations/0002_alter_agent_date_joined_alter_agent_license_end_date.py",
+        "summary": "Class Migration defined in api/migrations/0002_alter_agent_date_joined_alter_agent_license_end_date.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/migrations/0003_agent_subscription_date_subscriptionhistory.py:Migration",
+        "type": "class",
+        "name": "Migration",
+        "filePath": "api/migrations/0003_agent_subscription_date_subscriptionhistory.py",
+        "summary": "Class Migration defined in api/migrations/0003_agent_subscription_date_subscriptionhistory.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/models.py:Product",
+        "type": "class",
+        "name": "Product",
+        "filePath": "api/models.py",
+        "summary": "Class Product defined in api/models.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/models.py:downloadexcel",
+        "type": "class",
+        "name": "downloadexcel",
+        "filePath": "api/models.py",
+        "summary": "Class downloadexcel defined in api/models.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/models.py:reporttoday",
+        "type": "class",
+        "name": "reporttoday",
+        "filePath": "api/models.py",
+        "summary": "Class reporttoday defined in api/models.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/models.py:agent",
+        "type": "class",
+        "name": "agent",
+        "filePath": "api/models.py",
+        "summary": "Class agent defined in api/models.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/models.py:chat",
+        "type": "class",
+        "name": "chat",
+        "filePath": "api/models.py",
+        "summary": "Class chat defined in api/models.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/models.py:admindata",
+        "type": "class",
+        "name": "admindata",
+        "filePath": "api/models.py",
+        "summary": "Class admindata defined in api/models.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/models.py:SubscriptionHistory",
+        "type": "class",
+        "name": "SubscriptionHistory",
+        "filePath": "api/models.py",
+        "summary": "Class SubscriptionHistory defined in api/models.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/serializers.py:ChatSerializer",
+        "type": "class",
+        "name": "ChatSerializer",
+        "filePath": "api/serializers.py",
+        "summary": "Class ChatSerializer defined in api/serializers.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/serializers.py:ProductSerializer",
+        "type": "class",
+        "name": "ProductSerializer",
+        "filePath": "api/serializers.py",
+        "summary": "Class ProductSerializer defined in api/serializers.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/serializers.py:DownloadExcelSerializer",
+        "type": "class",
+        "name": "DownloadExcelSerializer",
+        "filePath": "api/serializers.py",
+        "summary": "Class DownloadExcelSerializer defined in api/serializers.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/serializers.py:ReportTodaySerializer",
+        "type": "class",
+        "name": "ReportTodaySerializer",
+        "filePath": "api/serializers.py",
+        "summary": "Class ReportTodaySerializer defined in api/serializers.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/serializers.py:AgentSerializer",
+        "type": "class",
+        "name": "AgentSerializer",
+        "filePath": "api/serializers.py",
+        "summary": "Class AgentSerializer defined in api/serializers.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/serializers.py:AccountSerializer",
+        "type": "class",
+        "name": "AccountSerializer",
+        "filePath": "api/serializers.py",
+        "summary": "Class AccountSerializer defined in api/serializers.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/task.py:print_every_5_seconds",
+        "type": "function",
+        "name": "print_every_5_seconds",
+        "filePath": "api/task.py",
+        "summary": "Function print_every_5_seconds defined in api/task.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/task.py:start_thread",
+        "type": "function",
+        "name": "start_thread",
+        "filePath": "api/task.py",
+        "summary": "Function start_thread defined in api/task.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/views.py:ProductCreate",
+        "type": "class",
+        "name": "ProductCreate",
+        "filePath": "api/views.py",
+        "summary": "Class ProductCreate defined in api/views.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/views.py:DownloadExcelZeroBalance",
+        "type": "class",
+        "name": "DownloadExcelZeroBalance",
+        "filePath": "api/views.py",
+        "summary": "Class DownloadExcelZeroBalance defined in api/views.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "class:api/views.py:LatestAccountAPIView",
+        "type": "class",
+        "name": "LatestAccountAPIView",
+        "filePath": "api/views.py",
+        "summary": "Class LatestAccountAPIView defined in api/views.py.",
+        "tags": [
+          "class",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:apiOverview",
+        "type": "function",
+        "name": "apiOverview",
+        "filePath": "api/views.py",
+        "summary": "Function apiOverview defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:saveMobile",
+        "type": "function",
+        "name": "saveMobile",
+        "filePath": "api/views.py",
+        "summary": "Function saveMobile defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:reportInsert",
+        "type": "function",
+        "name": "reportInsert",
+        "filePath": "api/views.py",
+        "summary": "Function reportInsert defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:deleteAll",
+        "type": "function",
+        "name": "deleteAll",
+        "filePath": "api/views.py",
+        "summary": "Function deleteAll defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:ShowAcAll",
+        "type": "function",
+        "name": "ShowAcAll",
+        "filePath": "api/views.py",
+        "summary": "Function ShowAcAll defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:ShowReportAll",
+        "type": "function",
+        "name": "ShowReportAll",
+        "filePath": "api/views.py",
+        "summary": "Function ShowReportAll defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:saveinsertform",
+        "type": "function",
+        "name": "saveinsertform",
+        "filePath": "api/views.py",
+        "summary": "Function saveinsertform defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:ShowsaveAll",
+        "type": "function",
+        "name": "ShowsaveAll",
+        "filePath": "api/views.py",
+        "summary": "Function ShowsaveAll defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:ViewSaved",
+        "type": "function",
+        "name": "ViewSaved",
+        "filePath": "api/views.py",
+        "summary": "Function ViewSaved defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:ViewUser",
+        "type": "function",
+        "name": "ViewUser",
+        "filePath": "api/views.py",
+        "summary": "Function ViewUser defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:ShowAccounts",
+        "type": "function",
+        "name": "ShowAccounts",
+        "filePath": "api/views.py",
+        "summary": "Function ShowAccounts defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:ViewSavedUser",
+        "type": "function",
+        "name": "ViewSavedUser",
+        "filePath": "api/views.py",
+        "summary": "Function ViewSavedUser defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:deleteDownloadExcel",
+        "type": "function",
+        "name": "deleteDownloadExcel",
+        "filePath": "api/views.py",
+        "summary": "Function deleteDownloadExcel defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:deleteProduct1",
+        "type": "function",
+        "name": "deleteProduct1",
+        "filePath": "api/views.py",
+        "summary": "Function deleteProduct1 defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:ShowAll",
+        "type": "function",
+        "name": "ShowAll",
+        "filePath": "api/views.py",
+        "summary": "Function ShowAll defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:ShowChat",
+        "type": "function",
+        "name": "ShowChat",
+        "filePath": "api/views.py",
+        "summary": "Function ShowChat defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:chatLoginUpdate",
+        "type": "function",
+        "name": "chatLoginUpdate",
+        "filePath": "api/views.py",
+        "summary": "Function chatLoginUpdate defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:ViewProduct",
+        "type": "function",
+        "name": "ViewProduct",
+        "filePath": "api/views.py",
+        "summary": "Function ViewProduct defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:CreateProduct",
+        "type": "function",
+        "name": "CreateProduct",
+        "filePath": "api/views.py",
+        "summary": "Function CreateProduct defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:Createchat",
+        "type": "function",
+        "name": "Createchat",
+        "filePath": "api/views.py",
+        "summary": "Function Createchat defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:updateProduct",
+        "type": "function",
+        "name": "updateProduct",
+        "filePath": "api/views.py",
+        "summary": "Function updateProduct defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:deleteProduct",
+        "type": "function",
+        "name": "deleteProduct",
+        "filePath": "api/views.py",
+        "summary": "Function deleteProduct defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:deleteReport",
+        "type": "function",
+        "name": "deleteReport",
+        "filePath": "api/views.py",
+        "summary": "Function deleteReport defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:regform",
+        "type": "function",
+        "name": "regform",
+        "filePath": "api/views.py",
+        "summary": "Function regform defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:saveinsert",
+        "type": "function",
+        "name": "saveinsert",
+        "filePath": "api/views.py",
+        "summary": "Function saveinsert defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:uploadExcel",
+        "type": "function",
+        "name": "uploadExcel",
+        "filePath": "api/views.py",
+        "summary": "Function uploadExcel defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:uploadDat",
+        "type": "function",
+        "name": "uploadDat",
+        "filePath": "api/views.py",
+        "summary": "Function uploadDat defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:downloadExcel1",
+        "type": "function",
+        "name": "downloadExcel1",
+        "filePath": "api/views.py",
+        "summary": "Function downloadExcel1 defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:readData",
+        "type": "function",
+        "name": "readData",
+        "filePath": "api/views.py",
+        "summary": "Function readData defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:index",
+        "type": "function",
+        "name": "index",
+        "filePath": "api/views.py",
+        "summary": "Function index defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:index1",
+        "type": "function",
+        "name": "index1",
+        "filePath": "api/views.py",
+        "summary": "Function index1 defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:privatePolicy",
+        "type": "function",
+        "name": "privatePolicy",
+        "filePath": "api/views.py",
+        "summary": "Function privatePolicy defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:login1",
+        "type": "function",
+        "name": "login1",
+        "filePath": "api/views.py",
+        "summary": "Function login1 defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:login",
+        "type": "function",
+        "name": "login",
+        "filePath": "api/views.py",
+        "summary": "Function login defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:register",
+        "type": "function",
+        "name": "register",
+        "filePath": "api/views.py",
+        "summary": "Function register defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:logout",
+        "type": "function",
+        "name": "logout",
+        "filePath": "api/views.py",
+        "summary": "Function logout defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:saveform",
+        "type": "function",
+        "name": "saveform",
+        "filePath": "api/views.py",
+        "summary": "Function saveform defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:saverecieved1",
+        "type": "function",
+        "name": "saverecieved1",
+        "filePath": "api/views.py",
+        "summary": "Function saverecieved1 defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:saveReport12",
+        "type": "function",
+        "name": "saveReport12",
+        "filePath": "api/views.py",
+        "summary": "Function saveReport12 defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:saveReport1",
+        "type": "function",
+        "name": "saveReport1",
+        "filePath": "api/views.py",
+        "summary": "Function saveReport1 defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:admindashboard",
+        "type": "function",
+        "name": "admindashboard",
+        "filePath": "api/views.py",
+        "summary": "Function admindashboard defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:adminlogin",
+        "type": "function",
+        "name": "adminlogin",
+        "filePath": "api/views.py",
+        "summary": "Function adminlogin defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:adminlogout",
+        "type": "function",
+        "name": "adminlogout",
+        "filePath": "api/views.py",
+        "summary": "Function adminlogout defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:agents",
+        "type": "function",
+        "name": "agents",
+        "filePath": "api/views.py",
+        "summary": "Function agents defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:agent_details",
+        "type": "function",
+        "name": "agent_details",
+        "filePath": "api/views.py",
+        "summary": "Function agent_details defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:create_agent",
+        "type": "function",
+        "name": "create_agent",
+        "filePath": "api/views.py",
+        "summary": "Function create_agent defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:update_agent",
+        "type": "function",
+        "name": "update_agent",
+        "filePath": "api/views.py",
+        "summary": "Function update_agent defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:update_subscription",
+        "type": "function",
+        "name": "update_subscription",
+        "filePath": "api/views.py",
+        "summary": "Function update_subscription defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:api/views.py:delete_agent",
+        "type": "function",
+        "name": "delete_agent",
+        "filePath": "api/views.py",
+        "summary": "Function delete_agent defined in api/views.py.",
+        "tags": [
+          "function",
+          "api"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "function:manage.py:main",
+        "type": "function",
+        "name": "main",
+        "filePath": "manage.py",
+        "summary": "Function main defined in manage.py.",
+        "tags": [
+          "function",
+          "django"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:chat-create/",
+        "type": "endpoint",
+        "name": "chat-create/",
+        "filePath": "api/urls.py",
+        "summary": "Route chat-create/ is handled by views.Createchat.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:chat-list/",
+        "type": "endpoint",
+        "name": "chat-list/",
+        "filePath": "api/urls.py",
+        "summary": "Route chat-list/ is handled by views.ShowChat.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:del-product/<str:pk>/",
+        "type": "endpoint",
+        "name": "del-product/<str:pk>/",
+        "filePath": "api/urls.py",
+        "summary": "Route del-product/<str:pk>/ is handled by views.deleteProduct1.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:del-downloadexcel/<str:pk>/",
+        "type": "endpoint",
+        "name": "del-downloadexcel/<str:pk>/",
+        "filePath": "api/urls.py",
+        "summary": "Route del-downloadexcel/<str:pk>/ is handled by views.deleteDownloadExcel.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:user-detail/<str:pk>/",
+        "type": "endpoint",
+        "name": "user-detail/<str:pk>/",
+        "filePath": "api/urls.py",
+        "summary": "Route user-detail/<str:pk>/ is handled by views.ViewUser.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:product-list/",
+        "type": "endpoint",
+        "name": "product-list/",
+        "filePath": "api/urls.py",
+        "summary": "Route product-list/ is handled by views.ShowAll.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:product-detail/<int:pk>/",
+        "type": "endpoint",
+        "name": "product-detail/<int:pk>/",
+        "filePath": "api/urls.py",
+        "summary": "Route product-detail/<int:pk>/ is handled by views.ViewProduct.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:accounts-list/<str:pk>",
+        "type": "endpoint",
+        "name": "accounts-list/<str:pk>",
+        "filePath": "api/urls.py",
+        "summary": "Route accounts-list/<str:pk> is handled by views.ShowAccounts.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:product-detail/<int:pk>/",
+        "type": "endpoint",
+        "name": "product-detail/<int:pk>/",
+        "filePath": "api/urls.py",
+        "summary": "Route product-detail/<int:pk>/ is handled by views.ViewProduct.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:product-create/",
+        "type": "endpoint",
+        "name": "product-create/",
+        "filePath": "api/urls.py",
+        "summary": "Route product-create/ is handled by views.CreateProduct.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:product-update/<int:pk>/",
+        "type": "endpoint",
+        "name": "product-update/<int:pk>/",
+        "filePath": "api/urls.py",
+        "summary": "Route product-update/<int:pk>/ is handled by views.updateProduct.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:product-delete/<int:pk>/",
+        "type": "endpoint",
+        "name": "product-delete/<int:pk>/",
+        "filePath": "api/urls.py",
+        "summary": "Route product-delete/<int:pk>/ is handled by views.deleteProduct.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:save/",
+        "type": "endpoint",
+        "name": "save/",
+        "filePath": "api/urls.py",
+        "summary": "Route save/ is handled by views.saveform.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:save-mobile/",
+        "type": "endpoint",
+        "name": "save-mobile/",
+        "filePath": "api/urls.py",
+        "summary": "Route save-mobile/ is handled by views.saveMobile.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:saved-list/",
+        "type": "endpoint",
+        "name": "saved-list/",
+        "filePath": "api/urls.py",
+        "summary": "Route saved-list/ is handled by views.ShowsaveAll.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:saved-detail/<int:pk>/",
+        "type": "endpoint",
+        "name": "saved-detail/<int:pk>/",
+        "filePath": "api/urls.py",
+        "summary": "Route saved-detail/<int:pk>/ is handled by views.ViewSaved.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:saved-detail/<int:pk>/<str:agentName>/",
+        "type": "endpoint",
+        "name": "saved-detail/<int:pk>/<str:agentName>/",
+        "filePath": "api/urls.py",
+        "summary": "Route saved-detail/<int:pk>/<str:agentName>/ is handled by views.ViewSaved.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:saved-detail-user/<str:pk>/",
+        "type": "endpoint",
+        "name": "saved-detail-user/<str:pk>/",
+        "filePath": "api/urls.py",
+        "summary": "Route saved-detail-user/<str:pk>/ is handled by views.ViewSavedUser.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:saverecieved/",
+        "type": "endpoint",
+        "name": "saverecieved/",
+        "filePath": "api/urls.py",
+        "summary": "Route saverecieved/ is handled by views.saverecieved1.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:saveinsert/",
+        "type": "endpoint",
+        "name": "saveinsert/",
+        "filePath": "api/urls.py",
+        "summary": "Route saveinsert/ is handled by views.saveinsert.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:save-insert/",
+        "type": "endpoint",
+        "name": "save-insert/",
+        "filePath": "api/urls.py",
+        "summary": "Route save-insert/ is handled by views.saveinsertform.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:report-delete/<int:pk>/",
+        "type": "endpoint",
+        "name": "report-delete/<int:pk>/",
+        "filePath": "api/urls.py",
+        "summary": "Route report-delete/<int:pk>/ is handled by views.deleteReport.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:report-list/",
+        "type": "endpoint",
+        "name": "report-list/",
+        "filePath": "api/urls.py",
+        "summary": "Route report-list/ is handled by views.ShowReportAll.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:report-insert/",
+        "type": "endpoint",
+        "name": "report-insert/",
+        "filePath": "api/urls.py",
+        "summary": "Route report-insert/ is handled by views.reportInsert.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:unique-ac-list/",
+        "type": "endpoint",
+        "name": "unique-ac-list/",
+        "filePath": "api/urls.py",
+        "summary": "Route unique-ac-list/ is handled by views.ShowAcAll.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:root",
+        "type": "endpoint",
+        "name": "/",
+        "filePath": "api/urls.py",
+        "summary": "Route / is handled by views.index.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:uploadExcel/",
+        "type": "endpoint",
+        "name": "uploadExcel/",
+        "filePath": "api/urls.py",
+        "summary": "Route uploadExcel/ is handled by views.uploadExcel.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:uploadDat/",
+        "type": "endpoint",
+        "name": "uploadDat/",
+        "filePath": "api/urls.py",
+        "summary": "Route uploadDat/ is handled by views.uploadDat.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:savereport/",
+        "type": "endpoint",
+        "name": "savereport/",
+        "filePath": "api/urls.py",
+        "summary": "Route savereport/ is handled by views.saveReport1.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:savereport/",
+        "type": "endpoint",
+        "name": "savereport/",
+        "filePath": "api/urls.py",
+        "summary": "Route savereport/ is handled by views.saveReport1.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:readData/",
+        "type": "endpoint",
+        "name": "readData/",
+        "filePath": "api/urls.py",
+        "summary": "Route readData/ is handled by views.readData.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:register",
+        "type": "endpoint",
+        "name": "register",
+        "filePath": "api/urls.py",
+        "summary": "Route register is handled by views.register.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:login",
+        "type": "endpoint",
+        "name": "login",
+        "filePath": "api/urls.py",
+        "summary": "Route login is handled by views.login.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:logout",
+        "type": "endpoint",
+        "name": "logout",
+        "filePath": "api/urls.py",
+        "summary": "Route logout is handled by views.logout.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:privacypolicy/",
+        "type": "endpoint",
+        "name": "privacypolicy/",
+        "filePath": "api/urls.py",
+        "summary": "Route privacypolicy/ is handled by views.privatePolicy.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:admindashboard/",
+        "type": "endpoint",
+        "name": "admindashboard/",
+        "filePath": "api/urls.py",
+        "summary": "Route admindashboard/ is handled by views.admindashboard.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:adminlogin/",
+        "type": "endpoint",
+        "name": "adminlogin/",
+        "filePath": "api/urls.py",
+        "summary": "Route adminlogin/ is handled by views.adminlogin.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:adminlogout/",
+        "type": "endpoint",
+        "name": "adminlogout/",
+        "filePath": "api/urls.py",
+        "summary": "Route adminlogout/ is handled by views.adminlogout.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:agents/",
+        "type": "endpoint",
+        "name": "agents/",
+        "filePath": "api/urls.py",
+        "summary": "Route agents/ is handled by views.agents.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:agents/create/",
+        "type": "endpoint",
+        "name": "agents/create/",
+        "filePath": "api/urls.py",
+        "summary": "Route agents/create/ is handled by views.create_agent.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:agents/update/<int:agent_id>/",
+        "type": "endpoint",
+        "name": "agents/update/<int:agent_id>/",
+        "filePath": "api/urls.py",
+        "summary": "Route agents/update/<int:agent_id>/ is handled by views.update_agent.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:agents/delete/<int:agent_id>/",
+        "type": "endpoint",
+        "name": "agents/delete/<int:agent_id>/",
+        "filePath": "api/urls.py",
+        "summary": "Route agents/delete/<int:agent_id>/ is handled by views.delete_agent.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:update-sub/<int:agent_id>/",
+        "type": "endpoint",
+        "name": "update-sub/<int:agent_id>/",
+        "filePath": "api/urls.py",
+        "summary": "Route update-sub/<int:agent_id>/ is handled by views.update_subscription.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:agent-details/<int:agent_id>/",
+        "type": "endpoint",
+        "name": "agent-details/<int:agent_id>/",
+        "filePath": "api/urls.py",
+        "summary": "Route agent-details/<int:agent_id>/ is handled by views.agent_details.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:add_new_account/",
+        "type": "endpoint",
+        "name": "add_new_account/",
+        "filePath": "api/urls.py",
+        "summary": "Route add_new_account/ is handled by ProductCreate.as_view(.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:get_new_accounts/",
+        "type": "endpoint",
+        "name": "get_new_accounts/",
+        "filePath": "api/urls.py",
+        "summary": "Route get_new_accounts/ is handled by DownloadExcelZeroBalance.as_view(.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/urls.py:latest-accounts/<str:agent_name>/",
+        "type": "endpoint",
+        "name": "latest-accounts/<str:agent_name>/",
+        "filePath": "api/urls.py",
+        "summary": "Route latest-accounts/<str:agent_name>/ is handled by LatestAccountAPIView.as_view(.",
+        "tags": [
+          "http-route"
+        ],
+        "complexity": "moderate"
+      },
+      {
+        "id": "endpoint:api/routing.py:ws/agents/$",
+        "type": "endpoint",
+        "name": "ws/agents/$",
+        "filePath": "api/routing.py",
+        "summary": "Route ws/agents/$ is handled by consumers.AgentConsumer.as_asgi(.",
+        "tags": [
+          "websocket"
+        ],
+        "complexity": "moderate"
+      }
+    ],
+    "edges": [
+      {
+        "source": "file:api/apps.py",
+        "target": "class:api/apps.py:ApiConfig",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/consumers.py",
+        "target": "class:api/consumers.py:AgentConsumer",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/migrations/0001_initial.py",
+        "target": "class:api/migrations/0001_initial.py:Migration",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/migrations/0002_alter_agent_date_joined_alter_agent_license_end_date.py",
+        "target": "class:api/migrations/0002_alter_agent_date_joined_alter_agent_license_end_date.py:Migration",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/migrations/0003_agent_subscription_date_subscriptionhistory.py",
+        "target": "class:api/migrations/0003_agent_subscription_date_subscriptionhistory.py:Migration",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/models.py",
+        "target": "class:api/models.py:Product",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/models.py",
+        "target": "class:api/models.py:downloadexcel",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/models.py",
+        "target": "class:api/models.py:reporttoday",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/models.py",
+        "target": "class:api/models.py:agent",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/models.py",
+        "target": "class:api/models.py:chat",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/models.py",
+        "target": "class:api/models.py:admindata",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/models.py",
+        "target": "class:api/models.py:SubscriptionHistory",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/serializers.py",
+        "target": "class:api/serializers.py:ChatSerializer",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/serializers.py",
+        "target": "class:api/serializers.py:ProductSerializer",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/serializers.py",
+        "target": "class:api/serializers.py:DownloadExcelSerializer",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/serializers.py",
+        "target": "class:api/serializers.py:ReportTodaySerializer",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/serializers.py",
+        "target": "class:api/serializers.py:AgentSerializer",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/serializers.py",
+        "target": "class:api/serializers.py:AccountSerializer",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/task.py",
+        "target": "function:api/task.py:print_every_5_seconds",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/task.py",
+        "target": "function:api/task.py:start_thread",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "class:api/views.py:ProductCreate",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "class:api/views.py:DownloadExcelZeroBalance",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "class:api/views.py:LatestAccountAPIView",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:apiOverview",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:saveMobile",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:reportInsert",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:deleteAll",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:ShowAcAll",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:ShowReportAll",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:saveinsertform",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:ShowsaveAll",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:ViewSaved",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:ViewUser",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:ShowAccounts",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:ViewSavedUser",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:deleteDownloadExcel",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:deleteProduct1",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:ShowAll",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:ShowChat",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:chatLoginUpdate",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:ViewProduct",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:CreateProduct",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:Createchat",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:updateProduct",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:deleteProduct",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:deleteReport",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:regform",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:saveinsert",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:uploadExcel",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:uploadDat",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:downloadExcel1",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:readData",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:index",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:index1",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:privatePolicy",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:login1",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:login",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:register",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:logout",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:saveform",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:saverecieved1",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:saveReport12",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:saveReport1",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:admindashboard",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:adminlogin",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:adminlogout",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:agents",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:agent_details",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:create_agent",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:update_agent",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:update_subscription",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "function:api/views.py:delete_agent",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:manage.py",
+        "target": "function:manage.py:main",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/admin.py",
+        "target": "file:api/models.py",
+        "type": "imports",
+        "direction": "forward",
+        "weight": 0.7
+      },
+      {
+        "source": "file:api/serializers.py",
+        "target": "file:api/models.py",
+        "type": "imports",
+        "direction": "forward",
+        "weight": 0.7
+      },
+      {
+        "source": "file:api/task.py",
+        "target": "file:api/models.py",
+        "type": "imports",
+        "direction": "forward",
+        "weight": 0.7
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "file:api/views.py",
+        "type": "imports",
+        "direction": "forward",
+        "weight": 0.7
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "file:api/models.py",
+        "type": "imports",
+        "direction": "forward",
+        "weight": 0.7
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "file:api/serializers.py",
+        "type": "imports",
+        "direction": "forward",
+        "weight": 0.7
+      },
+      {
+        "source": "file:product_api/asgi.py",
+        "target": "file:api/routing.py",
+        "type": "imports",
+        "direction": "forward",
+        "weight": 0.7
+      },
+      {
+        "source": "file:manage.py",
+        "target": "file:product_api/settings.py",
+        "type": "configures",
+        "direction": "forward",
+        "weight": 0.6
+      },
+      {
+        "source": "file:product_api/urls.py",
+        "target": "file:api/urls.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:product_api/asgi.py",
+        "target": "file:api/routing.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/routing.py",
+        "target": "file:api/consumers.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "file:api/models.py",
+        "type": "reads_from",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "file:api/models.py",
+        "type": "writes_to",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "file:api/serializers.py",
+        "type": "depends_on",
+        "direction": "forward",
+        "weight": 0.6
+      },
+      {
+        "source": "file:api/serializers.py",
+        "target": "file:api/models.py",
+        "type": "depends_on",
+        "direction": "forward",
+        "weight": 0.6
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:chat-create/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:chat-create/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:chat-list/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:chat-list/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:del-product/<str:pk>/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:del-product/<str:pk>/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:del-downloadexcel/<str:pk>/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:del-downloadexcel/<str:pk>/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:user-detail/<str:pk>/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:user-detail/<str:pk>/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:product-list/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:product-list/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:product-detail/<int:pk>/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:product-detail/<int:pk>/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:accounts-list/<str:pk>",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:accounts-list/<str:pk>",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:product-create/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:product-create/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:product-update/<int:pk>/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:product-update/<int:pk>/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:product-delete/<int:pk>/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:product-delete/<int:pk>/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:save/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:save/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:save-mobile/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:save-mobile/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:saved-list/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:saved-list/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:saved-detail/<int:pk>/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:saved-detail/<int:pk>/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:saved-detail/<int:pk>/<str:agentName>/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:saved-detail/<int:pk>/<str:agentName>/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:saved-detail-user/<str:pk>/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:saved-detail-user/<str:pk>/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:saverecieved/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:saverecieved/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:saveinsert/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:saveinsert/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:save-insert/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:save-insert/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:report-delete/<int:pk>/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:report-delete/<int:pk>/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:report-list/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:report-list/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:report-insert/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:report-insert/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:unique-ac-list/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:unique-ac-list/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:root",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:root",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:uploadExcel/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:uploadExcel/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:uploadDat/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:uploadDat/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:savereport/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:savereport/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:readData/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:readData/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:register",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:register",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:login",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:login",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:logout",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:logout",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:privacypolicy/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:privacypolicy/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:admindashboard/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:admindashboard/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:adminlogin/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:adminlogin/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:adminlogout/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:adminlogout/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:agents/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:agents/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:agents/create/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:agents/create/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:agents/update/<int:agent_id>/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:agents/update/<int:agent_id>/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:agents/delete/<int:agent_id>/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:agents/delete/<int:agent_id>/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:update-sub/<int:agent_id>/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:update-sub/<int:agent_id>/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:agent-details/<int:agent_id>/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/urls.py:agent-details/<int:agent_id>/",
+        "target": "file:api/views.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:add_new_account/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:get_new_accounts/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/urls.py",
+        "target": "endpoint:api/urls.py:latest-accounts/<str:agent_name>/",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "file:api/routing.py",
+        "target": "endpoint:api/routing.py:ws/agents/$",
+        "type": "contains",
+        "direction": "forward",
+        "weight": 1
+      },
+      {
+        "source": "endpoint:api/routing.py:ws/agents/$",
+        "target": "file:api/consumers.py",
+        "type": "routes",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/admindashboard.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/adminlogin.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/agentdata.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/agents.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/dataview.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/downloadExcel.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/index.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/login.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/navbar.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/noticeboard.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/privacypolicy.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/readData.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/register.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/registration.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/registrationFailure.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/registrationResult.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/saveRecieved.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/uploadDat.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:api/templates/uploadExcel.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/views.py",
+        "target": "document:dataview.html",
+        "type": "serves",
+        "direction": "forward",
+        "weight": 0.5
+      },
+      {
+        "source": "file:api/migrations/0001_initial.py",
+        "target": "file:api/models.py",
+        "type": "migrates",
+        "direction": "forward",
+        "weight": 0.7
+      },
+      {
+        "source": "file:api/migrations/0002_alter_agent_date_joined_alter_agent_license_end_date.py",
+        "target": "file:api/models.py",
+        "type": "migrates",
+        "direction": "forward",
+        "weight": 0.7
+      },
+      {
+        "source": "file:api/migrations/0003_agent_subscription_date_subscriptionhistory.py",
+        "target": "file:api/models.py",
+        "type": "migrates",
+        "direction": "forward",
+        "weight": 0.7
+      },
+      {
+        "source": "file:api/migrations/__init__.py",
+        "target": "file:api/models.py",
+        "type": "migrates",
+        "direction": "forward",
+        "weight": 0.7
+      },
+      {
+        "source": "config:requirements.txt",
+        "target": "file:product_api/settings.py",
+        "type": "configures",
+        "direction": "forward",
+        "weight": 0.6
+      },
+      {
+        "source": "config:newrelic.ini",
+        "target": "file:product_api/settings.py",
+        "type": "configures",
+        "direction": "forward",
+        "weight": 0.6
+      },
+      {
+        "source": "config:web.config",
+        "target": "file:product_api/settings.py",
+        "type": "configures",
+        "direction": "forward",
+        "weight": 0.6
+      }
+    ],
+    "layers": [
+      {
+        "id": "layer:entrypoints-and-deployment",
+        "name": "Entrypoints and Deployment",
+        "description": "Startup scripts, server entry points, runtime configuration, and dependency declarations.",
+        "nodeIds": [
+          "file:manage.py",
+          "config:newrelic.ini",
+          "file:product_api/__init__.py",
+          "file:product_api/asgi.py",
+          "file:product_api/settings.py",
+          "file:product_api/urls.py",
+          "file:product_api/wsgi.py",
+          "config:requirements.txt",
+          "pipeline:start-app.ps1",
+          "pipeline:start-product-api.ps1",
+          "config:web.config"
+        ]
+      },
+      {
+        "id": "layer:domain-and-api",
+        "name": "Domain and API",
+        "description": "Django app code for models, serializers, URL routes, views, websocket consumers, migrations, and tests.",
+        "nodeIds": [
+          "file:api/__init__.py",
+          "file:api/admin.py",
+          "file:api/apps.py",
+          "file:api/consumers.py",
+          "file:api/migrations/0001_initial.py",
+          "file:api/migrations/0002_alter_agent_date_joined_alter_agent_license_end_date.py",
+          "file:api/migrations/0003_agent_subscription_date_subscriptionhistory.py",
+          "file:api/migrations/__init__.py",
+          "file:api/models.py",
+          "file:api/routing.py",
+          "file:api/serializers.py",
+          "file:api/task.py",
+          "file:api/tests.py",
+          "file:api/urls.py",
+          "file:api/views.py",
+          "endpoint:api/urls.py:chat-create/",
+          "endpoint:api/urls.py:chat-list/",
+          "endpoint:api/urls.py:del-product/<str:pk>/",
+          "endpoint:api/urls.py:del-downloadexcel/<str:pk>/",
+          "endpoint:api/urls.py:user-detail/<str:pk>/",
+          "endpoint:api/urls.py:product-list/",
+          "endpoint:api/urls.py:product-detail/<int:pk>/",
+          "endpoint:api/urls.py:accounts-list/<str:pk>",
+          "endpoint:api/urls.py:product-detail/<int:pk>/",
+          "endpoint:api/urls.py:product-create/",
+          "endpoint:api/urls.py:product-update/<int:pk>/",
+          "endpoint:api/urls.py:product-delete/<int:pk>/",
+          "endpoint:api/urls.py:save/",
+          "endpoint:api/urls.py:save-mobile/",
+          "endpoint:api/urls.py:saved-list/",
+          "endpoint:api/urls.py:saved-detail/<int:pk>/",
+          "endpoint:api/urls.py:saved-detail/<int:pk>/<str:agentName>/",
+          "endpoint:api/urls.py:saved-detail-user/<str:pk>/",
+          "endpoint:api/urls.py:saverecieved/",
+          "endpoint:api/urls.py:saveinsert/",
+          "endpoint:api/urls.py:save-insert/",
+          "endpoint:api/urls.py:report-delete/<int:pk>/",
+          "endpoint:api/urls.py:report-list/",
+          "endpoint:api/urls.py:report-insert/",
+          "endpoint:api/urls.py:unique-ac-list/",
+          "endpoint:api/urls.py:root",
+          "endpoint:api/urls.py:uploadExcel/",
+          "endpoint:api/urls.py:uploadDat/",
+          "endpoint:api/urls.py:savereport/",
+          "endpoint:api/urls.py:savereport/",
+          "endpoint:api/urls.py:readData/",
+          "endpoint:api/urls.py:register",
+          "endpoint:api/urls.py:login",
+          "endpoint:api/urls.py:logout",
+          "endpoint:api/urls.py:privacypolicy/",
+          "endpoint:api/urls.py:admindashboard/",
+          "endpoint:api/urls.py:adminlogin/",
+          "endpoint:api/urls.py:adminlogout/",
+          "endpoint:api/urls.py:agents/",
+          "endpoint:api/urls.py:agents/create/",
+          "endpoint:api/urls.py:agents/update/<int:agent_id>/",
+          "endpoint:api/urls.py:agents/delete/<int:agent_id>/",
+          "endpoint:api/urls.py:update-sub/<int:agent_id>/",
+          "endpoint:api/urls.py:agent-details/<int:agent_id>/",
+          "endpoint:api/urls.py:add_new_account/",
+          "endpoint:api/urls.py:get_new_accounts/",
+          "endpoint:api/urls.py:latest-accounts/<str:agent_name>/",
+          "endpoint:api/routing.py:ws/agents/$"
+        ]
+      },
+      {
+        "id": "layer:templates",
+        "name": "Templates",
+        "description": "Server-rendered Django HTML templates used by account, admin, login, upload, and reporting flows.",
+        "nodeIds": [
+          "document:api/templates/admindashboard.html",
+          "document:api/templates/adminlogin.html",
+          "document:api/templates/agentdata.html",
+          "document:api/templates/agents.html",
+          "document:api/templates/dataview.html",
+          "document:api/templates/downloadExcel.html",
+          "document:api/templates/index.html",
+          "document:api/templates/login.html",
+          "document:api/templates/navbar.html",
+          "document:api/templates/noticeboard.html",
+          "document:api/templates/privacypolicy.html",
+          "document:api/templates/readData.html",
+          "document:api/templates/register.html",
+          "document:api/templates/registration.html",
+          "document:api/templates/registrationFailure.html",
+          "document:api/templates/registrationResult.html",
+          "document:api/templates/saveRecieved.html",
+          "document:api/templates/uploadDat.html",
+          "document:api/templates/uploadExcel.html"
+        ]
+      },
+      {
+        "id": "layer:first-party-static-assets",
+        "name": "First-party Static Assets",
+        "description": "Project CSS and browser JavaScript assets under static and collected assets.",
+        "nodeIds": [
+          "resource:assets/js/about.js",
+          "resource:assets/js/contact.js",
+          "resource:assets/js/custom.js",
+          "resource:assets/js/destinations.js",
+          "resource:assets/js/elements.js",
+          "resource:assets/js/jquery-3.2.1.min.js",
+          "resource:assets/js/news.js",
+          "resource:assets/styles/about.css",
+          "resource:assets/styles/about_responsive.css",
+          "resource:assets/styles/bootstrap4/bootstrap.min.css",
+          "resource:assets/styles/bootstrap4/bootstrap.min.js",
+          "resource:assets/styles/bootstrap4/popper.js",
+          "resource:assets/styles/contact.css",
+          "resource:assets/styles/contact_responsive.css",
+          "resource:assets/styles/destinations.css",
+          "resource:assets/styles/destinations_responsive.css",
+          "resource:assets/styles/elements.css",
+          "resource:assets/styles/elements_responsive.css",
+          "resource:assets/styles/main_styles.css",
+          "resource:assets/styles/news.css",
+          "resource:assets/styles/news_responsive.css",
+          "resource:assets/styles/responsive.css",
+          "resource:static/styles/about.css",
+          "resource:static/styles/about_responsive.css",
+          "resource:static/styles/bootstrap4/bootstrap.min.css",
+          "resource:static/styles/bootstrap4/bootstrap.min.js",
+          "resource:static/styles/bootstrap4/popper.js",
+          "resource:static/styles/contact.css",
+          "resource:static/styles/contact_responsive.css",
+          "resource:static/styles/destinations.css",
+          "resource:static/styles/destinations_responsive.css",
+          "resource:static/styles/elements.css",
+          "resource:static/styles/elements_responsive.css",
+          "resource:static/styles/main_styles.css",
+          "resource:static/styles/news.css",
+          "resource:static/styles/news_responsive.css",
+          "resource:static/styles/responsive.css"
+        ]
+      },
+      {
+        "id": "layer:data-samples",
+        "name": "Data Samples",
+        "description": "Text and DAT files used as sample or working inputs for account import workflows.",
+        "nodeIds": [
+          "resource:Text.dat",
+          "resource:Text.txt",
+          "resource:dat.txt",
+          "resource:name.txt",
+          "resource:name1.txt",
+          "config:requirements.txt",
+          "resource:text1.txt"
+        ]
+      }
+    ],
+    "tour": [
+      {
+        "order": 1,
+        "title": "Start the Django Project",
+        "description": "Begin at manage.py and product_api/settings.py to see how the app boots, selects settings, and configures Django, DRF, Channels, CORS, static files, and the database.",
+        "nodeIds": [
+          "file:manage.py",
+          "config:requirements.txt",
+          "file:product_api/settings.py"
+        ]
+      },
+      {
+        "order": 2,
+        "title": "Follow HTTP Routing",
+        "description": "Trace product_api/urls.py into api/urls.py to understand the REST and page endpoints exposed by the application.",
+        "nodeIds": [
+          "file:product_api/urls.py",
+          "file:api/urls.py",
+          "file:api/views.py"
+        ]
+      },
+      {
+        "order": 3,
+        "title": "Understand the Data Model",
+        "description": "Inspect the model and serializer layer that represents products, saved balances, reports, agents, chat messages, admins, and subscriptions.",
+        "nodeIds": [
+          "file:api/models.py",
+          "file:api/serializers.py"
+        ]
+      },
+      {
+        "order": 4,
+        "title": "Review Upload and Admin Workflows",
+        "description": "Most business behavior lives in api/views.py, including Excel/DAT import, account collection, login, reporting, admin dashboards, and subscription maintenance.",
+        "nodeIds": [
+          "file:api/views.py",
+          "document:api/templates/uploadExcel.html",
+          "document:api/templates/agents.html",
+          "document:api/templates/admindashboard.html"
+        ]
+      },
+      {
+        "order": 5,
+        "title": "Inspect Realtime Updates",
+        "description": "The ASGI and Channels files define the websocket path used for agent update messages.",
+        "nodeIds": [
+          "file:product_api/asgi.py",
+          "file:api/routing.py",
+          "file:api/consumers.py"
+        ]
+      }
+    ]
+  },
+  "issues": []
+}

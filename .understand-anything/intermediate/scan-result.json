@@ -1,0 +1,559 @@
+{
+  "projectName": "djangoApp",
+  "projectDescription": "Django and Django REST Framework application for account/product data import, daily collection reporting, agent/admin management, subscriptions, and Channels websocket updates.",
+  "languages": [
+    "CSS",
+    "HTML",
+    "INI",
+    "JavaScript",
+    "PowerShell",
+    "Python",
+    "Text",
+    "XML"
+  ],
+  "frameworks": [
+    "Django",
+    "Django REST Framework",
+    "Django Channels",
+    "Daphne",
+    "Whitenoise",
+    "OpenPyXL"
+  ],
+  "files": [
+    {
+      "path": "Text.dat",
+      "language": "Text",
+      "sizeLines": 32,
+      "fileCategory": "data"
+    },
+    {
+      "path": "Text.txt",
+      "language": "Text",
+      "sizeLines": 32,
+      "fileCategory": "data"
+    },
+    {
+      "path": "api/__init__.py",
+      "language": "Python",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/admin.py",
+      "language": "Python",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/apps.py",
+      "language": "Python",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/consumers.py",
+      "language": "Python",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/migrations/0001_initial.py",
+      "language": "Python",
+      "sizeLines": 100,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/migrations/0002_alter_agent_date_joined_alter_agent_license_end_date.py",
+      "language": "Python",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/migrations/0003_agent_subscription_date_subscriptionhistory.py",
+      "language": "Python",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/migrations/__init__.py",
+      "language": "Python",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/models.py",
+      "language": "Python",
+      "sizeLines": 111,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/routing.py",
+      "language": "Python",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/serializers.py",
+      "language": "Python",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/task.py",
+      "language": "Python",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/templates/admindashboard.html",
+      "language": "HTML",
+      "sizeLines": 52,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/adminlogin.html",
+      "language": "HTML",
+      "sizeLines": 55,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/agentdata.html",
+      "language": "HTML",
+      "sizeLines": 168,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/agents.html",
+      "language": "HTML",
+      "sizeLines": 330,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/dataview.html",
+      "language": "HTML",
+      "sizeLines": 1,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/downloadExcel.html",
+      "language": "HTML",
+      "sizeLines": 44,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/index.html",
+      "language": "HTML",
+      "sizeLines": 190,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/login.html",
+      "language": "HTML",
+      "sizeLines": 235,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/navbar.html",
+      "language": "HTML",
+      "sizeLines": 53,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/noticeboard.html",
+      "language": "HTML",
+      "sizeLines": 16,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/privacypolicy.html",
+      "language": "HTML",
+      "sizeLines": 145,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/readData.html",
+      "language": "HTML",
+      "sizeLines": 10,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/register.html",
+      "language": "HTML",
+      "sizeLines": 197,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/registration.html",
+      "language": "HTML",
+      "sizeLines": 64,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/registrationFailure.html",
+      "language": "HTML",
+      "sizeLines": 1,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/registrationResult.html",
+      "language": "HTML",
+      "sizeLines": 3,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/saveRecieved.html",
+      "language": "HTML",
+      "sizeLines": 89,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/uploadDat.html",
+      "language": "HTML",
+      "sizeLines": 18,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/templates/uploadExcel.html",
+      "language": "HTML",
+      "sizeLines": 40,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "api/tests.py",
+      "language": "Python",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/urls.py",
+      "language": "Python",
+      "sizeLines": 75,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/views.py",
+      "language": "Python",
+      "sizeLines": 1762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "assets/js/about.js",
+      "language": "JavaScript",
+      "sizeLines": 223,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/js/contact.js",
+      "language": "JavaScript",
+      "sizeLines": 221,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/js/custom.js",
+      "language": "JavaScript",
+      "sizeLines": 274,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/js/destinations.js",
+      "language": "JavaScript",
+      "sizeLines": 212,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/js/elements.js",
+      "language": "JavaScript",
+      "sizeLines": 391,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/js/jquery-3.2.1.min.js",
+      "language": "JavaScript",
+      "sizeLines": 5,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/js/news.js",
+      "language": "JavaScript",
+      "sizeLines": 164,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/styles/about.css",
+      "language": "CSS",
+      "sizeLines": 1151,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/styles/about_responsive.css",
+      "language": "CSS",
+      "sizeLines": 370,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/styles/bootstrap4/bootstrap.min.css",
+      "language": "CSS",
+      "sizeLines": 7,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/styles/bootstrap4/bootstrap.min.js",
+      "language": "JavaScript",
+      "sizeLines": 7,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/styles/bootstrap4/popper.js",
+      "language": "JavaScript",
+      "sizeLines": 2449,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/styles/contact.css",
+      "language": "CSS",
+      "sizeLines": 1089,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/styles/contact_responsive.css",
+      "language": "CSS",
+      "sizeLines": 370,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/styles/destinations.css",
+      "language": "CSS",
+      "sizeLines": 1185,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/styles/destinations_responsive.css",
+      "language": "CSS",
+      "sizeLines": 355,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/styles/elements.css",
+      "language": "CSS",
+      "sizeLines": 1378,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/styles/elements_responsive.css",
+      "language": "CSS",
+      "sizeLines": 360,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/styles/main_styles.css",
+      "language": "CSS",
+      "sizeLines": 1364,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/styles/news.css",
+      "language": "CSS",
+      "sizeLines": 1285,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/styles/news_responsive.css",
+      "language": "CSS",
+      "sizeLines": 352,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "assets/styles/responsive.css",
+      "language": "CSS",
+      "sizeLines": 419,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "dat.txt",
+      "language": "Text",
+      "sizeLines": 357,
+      "fileCategory": "data"
+    },
+    {
+      "path": "dataview.html",
+      "language": "HTML",
+      "sizeLines": 1,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "manage.py",
+      "language": "Python",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "name.txt",
+      "language": "Text",
+      "sizeLines": 303,
+      "fileCategory": "data"
+    },
+    {
+      "path": "name1.txt",
+      "language": "Text",
+      "sizeLines": 357,
+      "fileCategory": "data"
+    },
+    {
+      "path": "newrelic.ini",
+      "language": "INI",
+      "sizeLines": 259,
+      "fileCategory": "config"
+    },
+    {
+      "path": "product_api/__init__.py",
+      "language": "Python",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "product_api/asgi.py",
+      "language": "Python",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "product_api/settings.py",
+      "language": "Python",
+      "sizeLines": 191,
+      "fileCategory": "code"
+    },
+    {
+      "path": "product_api/urls.py",
+      "language": "Python",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "product_api/wsgi.py",
+      "language": "Python",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "requirements.txt",
+      "language": "Text",
+      "sizeLines": 50,
+      "fileCategory": "config"
+    },
+    {
+      "path": "start-app.ps1",
+      "language": "PowerShell",
+      "sizeLines": 49,
+      "fileCategory": "script"
+    },
+    {
+      "path": "start-product-api.ps1",
+      "language": "PowerShell",
+      "sizeLines": 15,
+      "fileCategory": "script"
+    },
+    {
+      "path": "static/styles/about.css",
+      "language": "CSS",
+      "sizeLines": 1151,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "static/styles/about_responsive.css",
+      "language": "CSS",
+      "sizeLines": 370,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "static/styles/bootstrap4/bootstrap.min.css",
+      "language": "CSS",
+      "sizeLines": 7,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "static/styles/bootstrap4/bootstrap.min.js",
+      "language": "JavaScript",
+      "sizeLines": 7,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "static/styles/bootstrap4/popper.js",
+      "language": "JavaScript",
+      "sizeLines": 2449,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "static/styles/contact.css",
+      "language": "CSS",
+      "sizeLines": 1089,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "static/styles/contact_responsive.css",
+      "language": "CSS",
+      "sizeLines": 370,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "static/styles/destinations.css",
+      "language": "CSS",
+      "sizeLines": 1185,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "static/styles/destinations_responsive.css",
+      "language": "CSS",
+      "sizeLines": 355,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "static/styles/elements.css",
+      "language": "CSS",
+      "sizeLines": 1378,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "static/styles/elements_responsive.css",
+      "language": "CSS",
+      "sizeLines": 360,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "static/styles/main_styles.css",
+      "language": "CSS",
+      "sizeLines": 1364,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "static/styles/news.css",
+      "language": "CSS",
+      "sizeLines": 1285,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "static/styles/news_responsive.css",
+      "language": "CSS",
+      "sizeLines": 352,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "static/styles/responsive.css",
+      "language": "CSS",
+      "sizeLines": 419,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "text1.txt",
+      "language": "Text",
+      "sizeLines": 303,
+      "fileCategory": "data"
+    },
+    {
+      "path": "web.config",
+      "language": "XML",
+      "sizeLines": 14,
+      "fileCategory": "config"
+    }
+  ],
+  "filteredByIgnore": 0
+}

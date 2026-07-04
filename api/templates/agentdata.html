@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent Details</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-size: 0.9rem;
+        }
+        .card {
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+            margin-bottom: 1.5rem;
+        }
+        .card-header {
+            font-weight: 600;
+        }
+        .table th {
+            background-color: #f8f9fa;
+            font-weight: 500;
+        }
+        .table td, .table th {
+            padding: 0.5rem;
+        }
+        .btn {
+            font-size: 0.8rem;
+            padding: 0.25rem 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+
+{% include 'navbar.html' %}
+
+<div class="container py-3">
+
+    <!-- HEADER -->
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h4>Agent Details</h4>
+        <a href="{% url 'agents' %}" class="btn btn-secondary">Back to Agents</a>
+    </div>
+
+    <div class="row">
+
+        <!-- PERSONAL INFORMATION -->
+        <div class="col-md-6">
+            <div class="card h-100">
+                <div class="card-header bg-primary text-white">
+                    Personal Information
+                </div>
+                <div class="card-body p-0">
+                    <table class="table table-bordered mb-0">
+                        <tr>
+                            <th style="width:40%">Name</th>
+                            <td>{{ agent.first_name }} {{ agent.last_name }}</td>
+                        </tr>
+                        <tr>
+                            <th>Email</th>
+                            <td>{{ agent.email }}</td>
+                        </tr>
+                        <tr>
+                            <th>Mobile</th>
+                            <td>{{ agent.mobile|default:"N/A" }}</td>
+                        </tr>
+                        <tr>
+                            <th>Username</th>
+                            <td>{{ agent.username }}</td>
+                        </tr>
+                        <tr>
+                            <th>Bank</th>
+                            <td>{{ agent.bank|default:"N/A" }}</td>
+                        </tr>
+                        <tr>
+                            <th>Date Joined</th>
+                            <td>{{ agent.date_joined|default:"N/A" }}</td>
+                        </tr>
+                        <tr>
+                            <th>Agent Printer Code</th>
+                            <td>{{ agent.agentPrinterCode|default:"N/A" }}</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- CURRENT SUBSCRIPTION -->
+        <div class="col-md-6">
+            <div class="card h-100">
+                <div class="card-header bg-primary text-white">
+                    Current Subscription
+                </div>
+                <div class="card-body p-0">
+                    <table class="table table-bordered mb-0">
+                        <tr>
+                            <th style="width:40%">Subscription Date</th>
+                            <td>{{ current_subscription.subscription_date|default:"N/A" }}</td>
+                        </tr>
+                        <tr>
+                            <th>Subscription Period</th>
+                            <td>{{ current_subscription.subscription_period|default:"N/A" }}</td>
+                        </tr>
+                        <tr>
+                            <th>License End Date</th>
+                            <td>{{ current_subscription.license_end_date|default:"N/A" }}</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SUBSCRIPTION HISTORY -->
+    <div class="card mt-3">
+        <div class="card-header bg-primary text-white">
+            Subscription History
+        </div>
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped mb-0">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Subscription Date</th>
+                            <th>Subscription Period</th>
+                            <th>License End Date</th>
+                            <th>Updated On</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% if subscription_history %}
+                            {% for sub in subscription_history %}
+                                <tr {% if current_subscription and current_subscription.id == sub.id %} class="table-success" {% endif %}>
+                                    <td>{{ forloop.counter }}</td>
+                                    <td>{{ sub.subscription_date|default:"N/A" }}</td>
+                                    <td>{{ sub.subscription_period|default:"N/A" }}</td>
+                                    <td>{{ sub.license_end_date|default:"N/A" }}</td>
+                                    <td>{{ sub.created_at|date:"Y-m-d H:i" }}</td>
+                                </tr>
+                            {% empty %}
+                                <tr>
+                                    <td colspan="5" class="text-center py-3">No subscription history found</td>
+                                </tr>
+                            {% endfor %}
+                        {% else %}
+                            <tr>
+                                <td colspan="5" class="text-center py-3">No subscription history found</td>
+                            </tr>
+                        {% endif %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

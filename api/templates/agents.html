@@ -1,0 +1,367 @@
+{% load date_extras %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agents</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- JQuery + DataTable -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css" rel="stylesheet">
+    <script src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+
+    <style>
+        .topbar {
+            background: #0d6efd;
+            padding: 10px 20px;
+            color: white;
+        }
+        .nav-tabs .nav-link {
+            color: black !important;
+        }
+        .nav-tabs .nav-link.active {
+            background-color: white !important;
+            color: #0d6efd !important;
+            border-color: white !important;
+            font-weight: bold;
+        }
+        body {
+            margin-left: 0 !important;
+            padding-left: 0 !important;
+        }
+        .container {
+            margin-left: 0 !important;
+            padding-left: 0 !important;
+            max-width: 100% !important;
+        }
+        .modal-lg {
+            max-width: 800px;
+        }
+
+        .modal-body h6 {
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #0d6efd;
+        }
+
+        .table th {
+            font-weight: 500;
+            background-color: #f8f9fa;
+        }
+
+        .table-responsive {
+            max-height: 300px;
+            overflow-y: auto;
+        }
+
+        .table-bordered {
+            font-size: 14px;
+        }
+
+        .action-cell {
+            min-width: 150px;
+            white-space: nowrap;
+        }
+
+        .icon-action {
+            width: 31px;
+            height: 31px;
+            padding: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            vertical-align: middle;
+        }
+    </style>
+
+    <script>
+        const agentSocket = new WebSocket(
+            'ws://' + window.location.host + '/ws/agents/'
+        );
+
+        agentSocket.onmessage = function(e) {
+            const data = JSON.parse(e.data);
+            const agentId = data.agent_id;
+            
+            // Update the specific row in the table
+            const row = document.querySelector(`tr[data-agent-id="${agentId}"]`);
+            if (row) {
+                row.querySelector('td:nth-child(10)').textContent = data.subscription_date;
+                row.querySelector('td:nth-child(11)').textContent = data.subscription_period;
+                row.querySelector('td:nth-child(12)').textContent = data.license_end_date;
+            }
+        };
+
+        agentSocket.onclose = function(e) {
+            console.error('Agent socket closed unexpectedly');
+        };
+    </script>
+</head>
+<body>
+
+{% include 'navbar.html' %}
+
+<div class="container mt-4">
+
+    <!-- TABS -->
+    <ul class="nav nav-tabs" id="myTabs">
+        <li class="nav-item">
+            <a class="nav-link active" data-bs-toggle="tab" href="#overview">Overview</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="tab" href="#list">Agents List</a>
+        </li>
+    </ul>
+
+    <div class="tab-content">
+
+        <!-- OVERVIEW TAB -->
+        <div class="tab-pane fade show active p-3 mt-3" id="overview">
+            <div class="row">
+                <div class="col-md-2 text-center">
+                    <div class="card shadow p-3">
+                        <h5>Total Agents</h5>
+                        <h2>{{ total_agents }}</h2>
+                    </div>
+                </div>
+
+                <div class="col-md-2 text-center">
+                    <div class="card shadow p-3">
+                        <h5>Total Banks</h5>
+                        <h2>{{ total_banks }}</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- AGENTS LIST TAB -->
+        <div class="tab-pane fade p-3 mt-3" id="list">
+
+            <!-- CREATE AGENT BUTTON -->
+            <button class="btn btn-primary mb-3" data-bs-toggle="modal" data-bs-target="#createAgentModal">+ Add Agent</button>
+
+            <!-- AGENTS TABLE -->             
+            <table id="agentsTable" class="display" style="width:100%">
+                <thead style="font-size: 15px;">
+                    <tr>                    
+                        <th>ID</th>
+                        <th>Name</th>                        
+                        <th>Email</th>
+                        <th>Mobile</th>                        
+                        <th>Joined On</th>
+                        <th>Bank</th>                        
+                        <th>Subscription Start Date</th>
+                        <th>Subscription Period</th>
+                        <th>End Date</th>                        
+                        <th style="width: 150px;">Actions</th>
+                    </tr>
+                </thead>
+                <tbody style="font-size: 12px;">
+                    {% for a in agents_data %}
+                    <tr data-agent-id="{{ a.id }}">
+                        <td>{{ a.id }}</td>
+                        <td>{{ a.first_name }} {{ a.last_name }}</td>                        
+                        <td>{{ a.email }}</td>
+                        <td>{{ a.mobile }}</td>                        
+                        <td>{{ a.date_joined }}</td>
+                        <td>{{ a.bank }}</td>                        
+                        <td>{{ a.last_subscription_date|default:"-" }}</td>
+<td>{{ a.last_subscription_period|default:"-" }}</td>
+<td>{{ a.last_license_end_date|default:"-" }}</td>
+                        <td class="action-cell">
+                            <button class="btn btn-primary btn-sm mt-1 icon-action" title="Edit agent" aria-label="Edit agent" data-bs-toggle="modal" data-bs-target="#updateAgentModal{{ a.id }}">
+                                <i class="bi bi-pencil-square"></i>
+                            </button>
+                            <button class="btn btn-warning btn-sm mt-1" style="font-size: 12px;" data-bs-toggle="modal" data-bs-target="#updateSubModal{{ a.id }}">Update Sub</button>                        
+                            <a class="btn btn-danger btn-sm mt-1 icon-action" title="Delete agent" aria-label="Delete agent" href="{% url 'delete-agent' a.id %}" onclick="return confirm('Delete this agent?')">
+                                <i class="bi bi-trash"></i>
+                            </a>
+                            <a class="btn btn-info btn-sm mt-1 icon-action" title="View agent details" aria-label="View agent details" href="{% url 'agent-details' a.id %}">
+                                <i class="bi bi-eye"></i>
+                            </a>
+                        </td>
+                    </tr>
+
+                    <!-- UPDATE AGENT MODAL -->
+                    <div class="modal fade" id="updateAgentModal{{ a.id }}" tabindex="-1">
+                      <div class="modal-dialog modal-lg">
+                        <div class="modal-content">
+                          <div class="modal-header">
+                            <h5 class="modal-title">Update Agent</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                          </div>
+                          <div class="modal-body">
+                            <form method="POST" action="{% url 'update-agent' a.id %}">
+                                {% csrf_token %}
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <label>First Name</label>
+                                        <input type="text" class="form-control" name="first_name" value="{{ a.first_name }}" required>
+                                        <label>Username</label>
+                                        <input type="text" class="form-control" name="username" value="{{ a.username }}" required>
+                                        <label>Mobile</label>
+                                        <input type="text" class="form-control" name="mobile" value="{{ a.mobile }}" required>
+                                        <label>Bank</label>
+                                        <input type="text" class="form-control" name="bank" value="{{ a.bank }}" required>
+                                        <!-- <label>Subscription Period</label>
+                                        <select name="subscription_period" class="form-control" required>
+                                            <option value="1 Year" {% if a.subscription_period == "1 Year" %}selected{% endif %}>1 Year</option>
+                                            <option value="2 Year" {% if a.subscription_period == "2 Year" %}selected{% endif %}>2 Year</option>
+                                            <option value="3 Year" {% if a.subscription_period == "3 Year" %}selected{% endif %}>3 Year</option>
+                                            <option value="5 Year" {% if a.subscription_period == "5 Year" %}selected{% endif %}>5 Year</option>
+                                        </select> -->
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label>Last Name</label>
+                                        <input type="text" class="form-control" name="last_name" value="{{ a.last_name }}" required>
+                                        <label>Email</label>
+                                        <input type="email" class="form-control" name="email" value="{{ a.email }}" required>
+                                        <label>Password</label>
+                                        <input type="text" class="form-control" name="password" value="{{ a.password }}" required>
+                                        <label>Date of Joined</label>
+                                        <input type="date" class="form-control" name="date_joined" value="{{ a.date_joined|html_date }}" required>
+                                        <label>Agent Printer Code</label>
+                                        <input type="text" class="form-control" name="agentPrinterCode" value="{{ a.agentPrinterCode }}" required>
+                                    </div>
+                                </div>
+                                <div class="mt-3">
+                                    <button type="submit" class="btn btn-success">Update</button>
+                                </div>
+                            </form>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- UPDATE SUBSCRIPTION MODAL -->
+                    <div class="modal fade" id="updateSubModal{{ a.id }}" tabindex="-1">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">Update Subscription</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+
+                            <form method="POST" action="{% url 'update-subscription' a.id %}">
+                                {% csrf_token %}
+
+                                <label>Subscription Period</label>
+                                <select name="subscription_period" class="form-control" required>
+                                    <option value="1 Year">1 Year</option>
+                                    <option value="2 Year">2 Year</option>
+                                    <option value="3 Year">3 Year</option>
+                                    <option value="5 Year">5 Year</option>
+                                </select>
+
+                                <button class="btn btn-success mt-3" type="submit">Update</button>
+                            </form>
+
+                        </div>
+                        </div>
+                    </div>
+                    </div>
+                                    
+                    {% endfor %}
+                </tbody>
+            </table>
+     
+        </div>
+    </div>
+</div>
+
+<!-- CREATE AGENT MODAL -->
+<div class="modal fade" id="createAgentModal" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Create Agent</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form method="POST" action="{% url 'create-agent' %}">
+            {% csrf_token %}
+            <div class="row">
+                <div class="col-md-6">
+                    <label>First Name</label>
+                    <input type="text" class="form-control" name="first_name" required>
+                    <label>Username</label>
+                    <input type="text" class="form-control" name="username" required>
+                    <label>Mobile</label>
+                    <input type="text" class="form-control" name="mobile" required>
+                    <label>Bank</label>
+                    <input type="text" class="form-control" name="bank" required>
+                    <label>Subscription Period</label>
+                    <select name="subscription_period" class="form-control" required>
+                        <option value="1 Year">1 Year</option>
+                        <option value="2 Year">2 Year</option>
+                        <option value="3 Year">3 Year</option>
+                        <option value="5 Year">5 Year</option>
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label>Last Name</label>
+                    <input type="text" class="form-control" name="last_name" required>
+                    <label>Email</label>
+                    <input type="email" class="form-control" name="email" required>
+                    <label>Password</label>
+                    <input type="text" class="form-control" name="password" required>
+                    <label>Date of Joined</label>
+                    <input type="date" class="form-control js-today-date" name="date_joined" required>
+                    <label>Agent Printer Code</label>
+                    <input type="text" class="form-control" name="agentPrinterCode" required>
+                </div>
+            </div>
+            <div class="mt-3">
+                <button type="submit" class="btn btn-success">Create</button>
+            </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<script>
+$(document).ready(function() {
+    $('#agentsTable').DataTable({
+        responsive: true
+    });
+
+    function todayHtmlDate() {
+        const today = new Date();
+        const day = String(today.getDate()).padStart(2, '0');
+        const month = String(today.getMonth() + 1).padStart(2, '0');
+        const year = today.getFullYear();
+        return `${year}-${month}-${day}`;
+    }
+
+    $('.js-today-date').each(function() {
+        if (!this.value) {
+            this.value = todayHtmlDate();
+        }
+    });
+
+    // Restore last active tab on page load
+    let lastTab = localStorage.getItem('lastTab');
+    if(lastTab) {
+        $('#myTabs a[href="' + lastTab + '"]').tab('show');
+    }
+    $('#myTabs a').on('shown.bs.tab', function(e) {
+        localStorage.setItem('lastTab', $(e.target).attr('href'));
+    });
+});
+</script>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+   N+,PIGMI,8004               ,         0,MUTNAL IRAPPA PRABU ,   1000.00,2017-11-13,         0@
+   N+,PIGMI,8001               ,         0,BASALIGUNDHI KAREPPA,  25045.00,2017-11-13,         0@
+   N+,PIGMI,8004               ,         0,MUTNAL IRAPPA PRABU ,   1001.00,2017-11-13,         0@
+   N+,PIGMI,8090               ,         0,BALIGAR ALLANUR ILAH,  10863.00,2018-02-26,         0@
+   N+,PIGMI,8001               ,         0,BASALIGUNDHI KAREPPA,  25168.00,2017-11-13,         0@
+   N+,PIGMI,8001               ,         0,BASALIGUNDHI KAREPPA,  25513.00,2017-11-13,         0@
+   N+,PIGMI,8001               ,         0,BASALIGUNDHI KAREPPA,  26191.00,2017-11-13,         0@
+   N+,PIGMI,8001               ,         0,BASALIGUNDHI KAREPPA,  26755.00,2017-11-13,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  14100.00,2017-11-13,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  14300.00,2017-11-13,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  14500.00,2017-11-13,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  14700.00,2017-11-13,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  14900.00,2017-11-13,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  15000.00,2017-11-13,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  15200.00,2017-11-13,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  15400.00,2017-11-13,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  15500.00,2017-11-13,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  15700.00,2017-11-13,         0@
+   N+,PIGMI,8001               ,         0,BASALIGUNDHI KAREPPA,  26955.00,2017-11-13,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  15900.00,2017-11-13,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  16000.00,2017-11-13,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  16200.00,2017-11-13,         0@
+   N+,PIGMI,8001               ,         0,BASALIGUNDHI KAREPPA,  27455.00,2017-11-13,         0@
+   N+,PIGMI,8016               ,         0,HIREMATH SHIVABODH C,   7000.00,2017-12-04,         0@
+   N+,PIGMI,8015               ,         0,TANVASHI GANESH RUDR,  35000.00,2017-12-04,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  16700.00,2017-11-13,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  17000.00,2017-11-13,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  17200.00,2017-11-13,         0@
+   N+,PIGMI,8004               ,         0,MUTNAL IRAPPA PRABU ,   1101.00,2017-11-13,         0@
+   N+,PIGMI,8005               ,         0,NAGANAVVAR SHRIPAD B,    100.00,2017-11-20,         0@
+   N+,PIGMI,8002               ,         0,GANIGER VITTAL S    ,  17400.00,2017-11-13,         0@

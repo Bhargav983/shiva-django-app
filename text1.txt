@@ -1,0 +1,302 @@
+$C0,3, 3000,0000000000000000000,0000000.00,00000000000000000000      3000,,18.08.22,1234512345@
+   N+,PIGMI,4006               ,         0,MAHADEVA CHANNAPPA B,    100.00,13.02.09,         0@
+   N+,PIGMI,40012              ,         0,LAXMAN VITTAL  HEBBA,     50.00,13.02.09,         0@
+   N+,PIGMI,40030              ,         0,RAMJAN ABDULSAB PIRA,     20.00,17.02.09,         0@
+   N+,PIGMI,40032              ,         0,KALLAPPA SIDDAPPA JA,    170.00,18.02.09,         0@
+   N+,PIGMI,40061              ,         0,BALAPPA SHETTEPPA BH,     30.00,20.02.09,         0@
+   N+,PIGMI,40066              ,         0,SHRIKANT ASHOK KALAL,    270.00,21.02.09,         0@
+   N+,PIGMI,400104             ,         0,BHIMAPPA BASAPPA HAL,     50.00,11.03.09,         0@
+   N+,PIGMI,400107             ,         0,YAMANAPPA LAGAMAPPA ,    430.00,11.03.09,         0@
+   N+,PIGMI,400110             ,         0,IRAPPA KRISHNAPPA NA,    185.00,13.03.09,         0@
+   N+,PIGMI,400112             ,         0,KRISHNAPPA SHIVAPPA ,     20.00,13.03.09,         0@
+   N+,PIGMI,400118             ,         0,LAXMAN HANAMANTA BAN,     20.00,17.03.09,         0@
+   N+,PIGMI,400145             ,         0,BASU AVANEPPA JAMBAG,    130.00,05.04.09,         0@
+   N+,PIGMI,400168             ,         0,BHUJAPPA SHANTAPPA  ,     50.00,05.05.09,         0@
+   N+,PIGMI,400172             ,         0,VISHWANAT BALAPPA PA,    230.00,09.05.09,         0@
+   N+,PIGMI,400178             ,         0,RAMESHA DONGARE BHOS,     95.00,17.05.09,         0@
+   N+,PIGMI,400179             ,         0,DONGARE RAMACHNDRA B,     95.00,17.05.09,         0@
+   N+,PIGMI,400189             ,         0,KRISHNAPPA DUNDAPPA ,     10.00,26.05.09,         0@
+   N+,PIGMI,400204             ,         0,LAXMAN YAMANAPPA DAL,     80.00,06.06.09,         0@
+   N+,PIGMI,400212             ,         0,SHIVAPPA BHIMAPPA JI,    200.00,19.06.09,         0@
+   N+,PIGMI,400269             ,         0,`RAVI DURGAPPA PADUM,    100.00,09.09.09,         0@
+   N+,PIGMI,400272             ,         0,MALLAPPA LAKKAPPA TE,     80.00,11.09.09,         0@
+   N+,PIGMI,400293             ,         0,KEMPANNA YALLAVVA JU,    120.00,05.10.09,         0@
+   N+,PIGMI,400307             ,         0,BASAVARAJ LAXMAN BAD,    100.00,15.10.09,         0@
+   N+,PIGMI,400324             ,         0,SUBHAS LAXMAN SAKREP,    180.00,04.11.09,         0@
+   N+,PIGMI,400326             ,         0,SHRISHAIL BASAPPA NI,    200.00,04.11.09,         0@
+   N+,PIGMI,400331             ,         0,BASAPPA RAMAPPA BELA,    100.00,07.11.09,         0@
+   N+,PIGMI,400334             ,         0,RAVI LAXMAN BANDIVAD,     20.00,09.11.09,         0@
+   N+,PIGMI,400337             ,         0,GURUPAD MUTTEPPA GOU,    160.00,11.11.09,         0@
+   N+,PIGMI,400348             ,         0,SHABAPPA BARAMAPPA M,    100.00,21.11.09,         0@
+   N+,PIGMI,400354             ,         0,SIDDAPPA MARUTI KAMB,     30.00,01.12.09,         0@
+   N+,PIGMI,400358             ,         0,LAXMAN KALLAPPA BENN,    200.00,05.12.09,         0@
+   N+,PIGMI,400363             ,         0,BASAVARAJ PAKIRAPPA ,    100.00,07.12.09,         0@
+   N+,PIGMI,400387             ,         0,CHANDRAPPA YASHAVANT,    120.00,01.01.10,         0@
+   N+,PIGMI,400392             ,         0,GANGAPPA KENCHAPPA N,    130.00,07.01.10,         0@
+   N+,PIGMI,400423             ,         0,RAYAPPA LAXMAN PADAD,     20.00,19.02.10,         0@
+   N+,PIGMI,400459             ,         0,MAHALINGA BALAPPA AV,    100.00,19.03.10,         0@
+   N+,PIGMI,400460             ,         0,PARASHURAM LAKKAPPA ,    190.00,20.03.10,         0@
+   N+,PIGMI,400466             ,         0,BHIMAPPA HANAMANTA M,    150.00,23.03.10,         0@
+   N+,PIGMI,400484             ,         0,SANGAPPA BALAPPA KAR,    100.00,06.04.10,         0@
+   N+,PIGMI,400502             ,         0,SHANUR SIDRAM BHOSAL,     50.00,30.04.10,         0@
+   N+,PIGMI,400503             ,         0,SHANKAR  LAKKAPPA PU,     80.00,30.04.10,         0@
+   N+,PIGMI,400508             ,         0,MAHADEV SIDRAM BHOSA,     50.00,03.05.10,         0@
+   N+,PIGMI,400521             ,         0,KRISHNAPPA  HANAMNTA,    370.00,19.05.10,         0@
+   N+,PIGMI,400534             ,         0,SATTEPPA SHIVAPPA B.,     50.00,29.05.10,         0@
+   N+,PIGMI,400535             ,         0,MAHANTESHA SIDDU BHO,    180.00,29.05.10,         0@
+   N+,PIGMI,400538             ,         0,BALAPPA BASAPPA TADA,    100.00,01.06.10,         0@
+   N+,PIGMI,400541             ,         0,MADINA RASEED ATTAR ,    150.00,09.06.10,         0@
+   N+,PIGMI,400559             ,         0,VITTAL AVVANNA KALAN,    100.00,30.06.10,         0@
+   N+,PIGMI,400565             ,         0,ROJA MODISHA HADIMAN,    135.00,08.07.10,         0@
+   N+,PIGMI,400599             ,         0,KALAPPA DYAMAPPA BAD,    100.00,25.08.10,         0@
+   N+,PIGMI,400603             ,         0,MUTTEPPA RAMANAGOUDA,    150.00,30.08.10,         0@
+   N+,PIGMI,400608             ,         0,MALLIKARJUN RAMAPPA ,    255.00,02.09.10,         0@
+   N+,PIGMI,400633             ,         0,SURESH HANAMANTAPPA ,    150.00,27.09.10,         0@
+   N+,PIGMI,400636             ,         0,GIRIJAVVA LAGAMAPPA ,    205.00,29.09.10,         0@
+   N+,PIGMI,400650             ,         0,YASHAVANT BHIMAPPA K,    100.00,22.10.10,         0@
+   N+,PIGMI,400653             ,         0,LAXMI MALLAPPA MALAD,     40.00,27.10.10,         0@
+   N+,PIGMI,400711             ,         0,SHRISHAIL CHANNABASA,     50.00,30.03.11,         0@
+   N+,PIGMI,400712             ,         0,BASAVARAJ SATTEPPA Y,    100.00,06.03.11,         0@
+   N+,PIGMI,400721             ,         0,SHIMON BUDDIVANTA KA,     65.00,16.03.11,         0@
+   N+,PIGMI,400724             ,         0,MALLAVVA KALLAPPA JA,    100.00,21.03.11,         0@
+   N+,PIGMI,400727             ,         0,SOMANATHA DYAMAPPA B,    180.00,23.03.11,         0@
+   N+,PIGMI,400739             ,         0,YALLAPPA VENKAPPA NI,    130.00,29.03.11,         0@
+   N+,PIGMI,400762             ,         0,AKASHA ARJUN KOLUR  ,     20.00,18.04.11,         0@
+   N+,PIGMI,400774             ,         0,KENCHAPPA SIDRAMAPPA,    100.00,04.05.11,         0@
+   N+,PIGMI,400786             ,         0,CHANDRASHEKHAR RANGA,     50.00,13.05.11,         0@
+   N+,PIGMI,400793             ,         0,LAXMI SAIDAPPA GADAD,    550.00,22.05.11,         0@
+   N+,PIGMI,400810             ,         0,ANAND SHANKAR WALI  ,    100.00,15.06.11,         0@
+   N+,PIGMI,400813             ,         0,SURESH YALLAPPA PADA,    250.00,17.06.11,         0@
+   N+,PIGMI,400835             ,         0,SHANKAR SIDRAM TEGGI,    100.00,14.07.11,         0@
+   N+,PIGMI,400863             ,         0,KALAPPA BALAPPA KAMB,    300.00,07.09.11,         0@
+   N+,PIGMI,400882             ,         0,ANNAPURNA SRISHAIL B,    420.00,03.10.11,         0@
+   N+,PIGMI,400890             ,         0,BASAPPA SIDDALINGAPP,    220.00,18.10.11,         0@
+   N+,PIGMI,400911             ,         0,VEERABADRAYYA SIDDAR,     20.00,23.11.11,         0@
+   N+,PIGMI,400924             ,         0,LAKKAPPA  HANAMANTA ,    150.00,09.01.12,         0@
+   N+,PIGMI,400937             ,         0,SUBHAS SHIVALINGAPPA,    115.00,11.02.12,         0@
+   N+,PIGMI,400964             ,         0,ARJUN NAGAPPA BIJAGU,     30.00,22.03.12,         0@
+   N+,PIGMI,400980             ,         0,SHANKAR DUNDAPPA HAL,   1050.00,01.04.12,         0@
+   N+,PIGMI,400994             ,         0,DIPAK BASAVARAJ BARA,    160.00,27.04.12,         0@
+   N+,PIGMI,4001041            ,         0,SANNASIDDAPPA KALLAP,     35.00,03.08.12,         0@
+   N+,PIGMI,4001057            ,         0,PUNDALIK BASAPPA BET,     25.00,07.09.12,         0@
+   N+,PIGMI,4001058            ,         0,GANGAVVA PANDAPPA BO,    100.00,08.09.12,         0@
+   N+,PIGMI,4001066            ,         0,VASANTA KALLOLEPPA  ,    100.00,27.09.12,         0@
+   N+,PIGMI,4001069            ,         0,BASAGOUDA SATTEPPA B,    100.00,05.10.12,         0@
+   N+,PIGMI,4001098            ,         0,SATTEPPA BALAPPA BAS,    250.00,09.12.12,         0@
+   N+,PIGMI,4001123            ,         0,SHARADA APPAYYA DABB,     10.00,19.01.13,         0@
+   N+,PIGMI,4001127            ,         0,BHIMAPPA RANAPPA KEN,    200.00,01.02.13,         0@
+   N+,PIGMI,4001129            ,         0,BHIMASHI TULAJARAM  ,     60.00,05.02.13,         0@
+   N+,PIGMI,4001130            ,         0,BASAPPA RAMAPPA BELA,     50.00,11.02.13,         0@
+   N+,PIGMI,4001142            ,         0,SUBHAS BASAVANTAPPA ,     60.00,05.03.13,         0@
+   N+,PIGMI,4001143            ,         0,MELAPPA SABAPPA MALL,    100.00,09.03.13,         0@
+   N+,PIGMI,4001163            ,         0,MUTTEPPA KEMPANNA DA,    345.00,30.03.13,         0@
+   N+,PIGMI,4001177            ,         0,DHAREPPA SHIVALINGAP,     50.00,12.04.13,         0@
+   N+,PIGMI,4001200            ,         0,RAVI RAMAPPA GANIGER,    100.00,19.05.13,         0@
+   N+,PIGMI,4001210            ,         0,ARJUN NAGAPPA BIJAGU,     50.00,10.06.13,         0@
+   N+,PIGMI,4001241            ,         0,MAHADEV BALAPPA MAIL,     60.00,16.08.13,         0@
+   N+,PIGMI,4001248            ,         0,MANJUNAT MARUTI BAND,     45.00,24.08.13,         0@
+   N+,PIGMI,4001269            ,         0,MALLU ISHWAR EXAMBI ,    200.00,07.10.13,         0@
+   N+,PIGMI,4001304            ,         0,MAHADEV DUNDAPPA HAL,    340.00,20.12.13,         0@
+   N+,PIGMI,4001314            ,         0,KASTURI SIDDAPPA NAN,     50.00,03.01.14,         0@
+   N+,PIGMI,4001316            ,         0,NIJAGUNI BHIMAPPA HO,    200.00,08.01.14,         0@
+   N+,PIGMI,4001343            ,         0,SIDDAPPA SHIVAPPA MA,    500.00,25.03.14,         0@
+   N+,PIGMI,4001346            ,         0,BASVARAJ ADIVEPPA HO,    300.00,29.03.14,         0@
+   N+,PIGMI,4001355            ,         0,PUNDLIK MURIGEPPA MU,    190.00,09.04.14,         0@
+   N+,PIGMI,4001370            ,         0,YASHAVANT BHIMAPPA K,    250.00,02.06.14,         0@
+   N+,PIGMI,4001379            ,         0,SHANKAR SIDRAM TEGGI,    305.00,13.06.14,         0@
+   N+,PIGMI,4001415            ,         0,SURESH ISURESH IRAPP,     75.00,30.09.14,         0@
+   N+,PIGMI,4001416            ,         0,SIDDAMALLA  SIDDAPPA,    300.00,09.10.14,         0@
+   N+,PIGMI,4001425            ,         0,ANAND GIRIMALLA TALA,    130.00,08.11.14,         0@
+   N+,PIGMI,4001429            ,         0,MANING NIJALINGAPPA ,    150.00,21.11.14,         0@
+   N+,PIGMI,4001434            ,         0,IRAPPA VEERUPAKSHAPP,   1205.00,09.12.14,         0@
+   N+,PIGMI,4001437            ,         0,HANAMANT BASAVANT BH,   1130.00,19.12.14,         0@
+   N+,PIGMI,4001462            ,         0,RAMAPPA HANAMANT CHO,     10.00,31.03.15,         0@
+   N+,PIGMI,4001463            ,         0,MAHADEV PARAPPA AKKI,    150.00,31.03.15,         0@
+   N+,PIGMI,4001495            ,         0,KALLAPPA SHETTIBA GO,     40.00,29.06.15,         0@
+   N+,PIGMI,4001496            ,         0,KASTURI SIDDAPPA NAN,    190.00,01.07.15,         0@
+   N+,PIGMI,4001513            ,         0,DEEPA VASANT PATTAR ,     20.00,22.08.15,         0@
+   N+,PIGMI,4001517            ,         0,MAHADEV IRAPPA PATTA,    140.00,04.09.15,         0@
+   N+,PIGMI,4001523            ,         0,RAJU GOURAVVA GIDDAV,    680.00,27.09.15,         0@
+   N+,PIGMI,4001524            ,         0,GOPAL VITTAL PUJERI ,    100.00,27.09.15,         0@
+   N+,PIGMI,4001526            ,         0,HUSENASAB GAIBUSAB N,    400.00,29.09.15,         0@
+   N+,PIGMI,4001529            ,         0,SHANKAR BASAPPA HALI,    100.00,01.10.15,         0@
+   N+,PIGMI,4001542            ,         0,SHIVANAND APPAYYA SI,     50.00,28.10.15,         0@
+   N+,PIGMI,4001547            ,         0,MAHMADAYASIN SHAMASH,     40.00,02.11.15,         0@
+   N+,PIGMI,4001555            ,         0,YASHAVANT SHIVAPPA S,    300.00,04.12.15,         0@
+   N+,PIGMI,4001557            ,         0,IRSHAD SIKANDAR ATTA,    100.00,14.12.15,         0@
+   N+,PIGMI,4001567            ,         0,SIDDAPPA SHIVAPPA MA,    100.00,21.01.16,         0@
+   N+,PIGMI,4001571            ,         0,PRAKASH KRISHNAPPA A,     50.00,10.02.16,         0@
+   N+,PIGMI,4001588            ,         0,RAMESH TUKKARAM BELL,    200.00,18.04.16,         0@
+   N+,PIGMI,4001609            ,         0,KEMPANNA RAMAPPA SAK,     70.00,20.06.16,         0@
+   N+,PIGMI,4001611            ,         0,SANTOSH GANAPATI TIP,     70.00,25.06.16,         0@
+   N+,PIGMI,4001625            ,         0,GAIBU AMINASAB PIRAJ,    100.00,09.08.16,         0@
+   N+,PIGMI,4001644            ,         0,BANDUSAB SULTANSAB A,    170.00,21.10.16,         0@
+   N+,PIGMI,4001648            ,         0,RAJU CHINNAPPA KARIH,    300.00,28.10.16,         0@
+   N+,PIGMI,4001667            ,         0,NAJIRAHMAD DASTAGEER,    160.00,10.02.17,         0@
+   N+,PIGMI,4001668            ,         0,VITTAL UDDAPPA PADAD,   1950.00,10.02.17,         0@
+   N+,PIGMI,4001686            ,         0,ABBASALI UMARASABA M,     50.00,10.03.17,         0@
+   N+,PIGMI,4001712            ,         0,LAKKAPPA SANGAPPA PA,     50.00,01.07.17,         0@
+   N+,PIGMI,4001713            ,         0,BASAGOUDA SATTEPPA B,     80.00,17.06.17,         0@
+   N+,PIGMI,4001721            ,         0,NAJIRAHMAD DASTAGEER,    200.00,23.07.17,         0@
+   N+,PIGMI,4001738            ,         0,HASINA GOUSAB ATTAR ,    100.00,22.09.17,         0@
+   N+,PIGMI,4001754            ,         0,ABDULARAHIM NABISAB ,     20.00,11.11.17,         0@
+   N+,PIGMI,4001756            ,         0,BHUMIKA BASAVARAJ MA,   1100.00,10.11.17,         0@
+   N+,PIGMI,4001760            ,         0,SUSHILA BHIMAPPA SAK,    740.00,15.11.17,         0@
+   N+,PIGMI,4001764            ,         0,LAKKAPPA SANGAPPA PA,    400.00,22.11.17,         0@
+   N+,PIGMI,4001770            ,         0,RAMESH R B          ,    200.00,27.11.17,         0@
+   N+,PIGMI,4001776            ,         0,MAHADEV ARJUN PADADA,    100.00,17.12.17,         0@
+   N+,PIGMI,4001785            ,         0,SHABAPPA BARAMAPPA M,    460.00,23.01.18,         0@
+   N+,PIGMI,4001787            ,         0,NINGAVVA SURESH BANG,    770.00,30.01.18,         0@
+   N+,PIGMI,4001798            ,         0,MALAKARI SIDDAPPA GO,     80.00,26.02.18,         0@
+   N+,PIGMI,4001801            ,         0,SHOBHA BALAPPA KOLI ,    100.00,05.03.18,         0@
+   N+,PIGMI,4001842            ,         0,BASAPPA SIDDAPPA PAT,    515.00,29.06.18,         0@
+   N+,PIGMI,4001851            ,         0,RAJU SHANKAR HALIGOU,     70.00,18.07.18,         0@
+   N+,PIGMI,4001859            ,         0,SURESH KIRAN BANGARI,    100.00,29.07.18,         0@
+   N+,PIGMI,4001872            ,         0,MANINGAPPA AJJAPPA G,     80.00,10.09.18,         0@
+   N+,PIGMI,4001875            ,         0,BALAPPA SHANKAR KAMB,    100.00,01.10.18,         0@
+   N+,PIGMI,4001877            ,         0,ARJUN NAGAPPA BIJAGU,   1250.00,06.10.18,         0@
+   N+,PIGMI,4001883            ,         0,SHOBHA BHIMAPPA MUGA,    100.00,24.10.18,         0@
+   N+,PIGMI,4001889            ,         0,RAMESH SUKUMAR JOKI ,    500.00,10.11.18,         0@
+   N+,PIGMI,4001893            ,         0,AMIR ALISAB ATTAR   ,   7750.00,16.11.18,         0@
+   N+,PIGMI,4001894            ,         0,VIVEK MANOHAR KATHEN,    100.00,17.11.18,         0@
+   N+,PIGMI,4001900            ,         0,APPAYYA LAKKAPPA PUJ,    150.00,07.12.18,         0@
+   N+,PIGMI,4001904            ,         0,BALAPPA SHIVAPPA NID,    100.00,21.12.18,         0@
+   N+,PIGMI,4001905            ,         0,CHANDRASHEKHAR  SHAN,    600.00,25.12.18,         0@
+   N+,PIGMI,4001912            ,         0,ANAND SHANKAR MALOJI,    100.00,11.01.19,         0@
+   N+,PIGMI,4001916            ,         0,MAHANTESH BASAVANNI ,   1160.00,05.02.19,         0@
+   N+,PIGMI,4001920            ,         0,SHIVANANDA DUNDAPPA ,   1400.00,08.02.19,         0@
+   N+,PIGMI,4001921            ,         0,YALLAPPA SHETTEPPA B,    200.00,08.02.19,         0@
+   N+,PIGMI,4001923            ,         0,DILIP LAXMAN HARIJAN,    100.00,12.02.19,         0@
+   N+,PIGMI,4001938            ,         0,DEEPA MANJUNATH CHAN,   1450.00,16.02.19,         0@
+   N+,PIGMI,4001939            ,         0,PATREPPA NILAPPA BAD,    570.00,15.02.19,         0@
+   N+,PIGMI,4001941            ,         0,KAVYA D GUDAGAPPANAV,     30.00,22.02.19,         0@
+   N+,PIGMI,4001942            ,         0,SUBHAS SIDRAM SHYABA,    560.00,24.02.19,         0@
+   N+,PIGMI,4001945            ,         0,YANKAPPA DADAPPA BHA,    180.00,26.02.19,         0@
+   N+,PIGMI,4001946            ,         0,RAMESH SHIVAPPA BELA,     10.00,26.02.19,         0@
+   N+,PIGMI,4001951            ,         0,PARAMANAND KEMPANNA ,    215.00,04.03.19,         0@
+   N+,PIGMI,4001952            ,         0,DEVARAJ BHUJAPPA PRA,     70.00,04.03.19,         0@
+   N+,PIGMI,4001956            ,         0,SHIVAJI BHIMASHI MAV,    140.00,06.03.19,         0@
+   N+,PIGMI,4001958            ,         0,MUTTURAJ BHIMAPPA HA,    600.00,07.03.19,         0@
+   N+,PIGMI,4001959            ,         0,MAHADEV SIDDAPPA PAT,   2500.00,07.03.19,         0@
+   N+,PIGMI,4001960            ,         0,MARUTI MALLAPPA GURA,    350.00,09.03.19,         0@
+   N+,PIGMI,4001966            ,         0,SIDDU SATTEPPA KARAV,     55.00,15.03.19,         0@
+   N+,PIGMI,4001968            ,         0,SHANKAR BASAPPA HALI,   1010.00,23.03.19,         0@
+   N+,PIGMI,4001977            ,         0,BASAVARAJ VENKAPPA K,   4680.00,03.04.19,         0@
+   N+,PIGMI,4001986            ,         0,SANGAYYA RUDRAYYA VA,    360.00,08.04.19,         0@
+   N+,PIGMI,4001987            ,         0,SADASHIV MALLAPPA SA,   1580.00,10.04.19,         0@
+   N+,PIGMI,4001988            ,         0,NAGESH BHIMAPPA KARA,     55.00,11.04.19,         0@
+   N+,PIGMI,4001999            ,         0,GOPAL BASAVANT BHAJA,   1940.00,18.04.19,         0@
+   N+,PIGMI,4002002            ,         0,MUTTU MARUTI BHAJANT,    100.00,03.05.19,         0@
+   N+,PIGMI,4002006            ,         0,MUTTU MARUTI BHAJANT,    600.00,15.05.19,         0@
+   N+,PIGMI,4002018            ,         0,RAYAGOUD BASAPPA KEM,   1650.00,10.07.19,         0@
+   N+,PIGMI,4002026            ,         0,APPALAL ALISAB ATTAR,     20.00,28.07.19,         0@
+   N+,PIGMI,4002031            ,         0,SANTOSH VIJAY JANVEK,     50.00,22.08.19,         0@
+   N+,PIGMI,4002036            ,         0,MUBARAK ALISAB ATTAR,    100.00,04.09.19,         0@
+   N+,PIGMI,4002038            ,         0,PUNDALIK LAKKAPPA MA,    800.00,09.09.19,         0@
+   N+,PIGMI,4002051            ,         0,MALLIKARJUN IRAPPA B,    500.00,15.11.19,         0@
+   N+,PIGMI,4002060            ,         0,YALLAPPA SHETTEPPA B,   2700.00,04.12.19,         0@
+   N+,PIGMI,4002063            ,         0,LAKKAPPA  DUNDAPPA K,    200.00,11.12.19,         0@
+   N+,PIGMI,4002065            ,         0,LAGAMAVVA LAKKAPPA P,    600.00,21.12.19,         0@
+   N+,PIGMI,4002070            ,         0,ARUN BHIMASHI KALAL ,    270.00,20.01.20,         0@
+   N+,PIGMI,4002083            ,         0,YASIN SIKANDAR SILED,    300.00,19.02.20,         0@
+   N+,PIGMI,4002085            ,         0,SHRIKANT MAHADEV HUR,    100.00,26.02.20,         0@
+   N+,PIGMI,4002092            ,         0,MUTTEPPA PAVADEPPA M,    180.00,03.03.20,         0@
+   N+,PIGMI,4002098            ,         0,SIDDARODH SURESH YAR,    250.00,03.03.20,         0@
+   N+,PIGMI,4002102            ,         0,PUNDALIK ALLAPPA ARA,    650.00,03.03.20,         0@
+   N+,PIGMI,4002104            ,         0,SIDDAPPA KAREPPA TUR,    100.00,03.03.20,         0@
+   N+,PIGMI,4002105            ,         0,MEHABOOB VAJIRASAB S,    140.00,04.03.20,         0@
+   N+,PIGMI,4002106            ,         0,HNAMANT SIDRAM HALIJ,    400.00,05.03.20,         0@
+   N+,PIGMI,4002108            ,         0,MAHADEV SHRIKANTA SA,    100.00,07.03.20,         0@
+   N+,PIGMI,4002125            ,         0,GANGAPPA BHIMAPPA BH,    680.00,16.06.20,         0@
+   N+,PIGMI,4002140            ,         0,MANJUNATH MARUTI BAN,    500.00,14.08.20,         0@
+   N+,PIGMI,4002147            ,         0,SHANTAVVA RAMAPPA BA,     10.00,28.08.20,         0@
+   N+,PIGMI,4002155            ,         0,PRAKASHA SATAPPA KOL,   2000.00,21.09.20,         0@
+   N+,PIGMI,4002158            ,         0,BHIMAPPA SANTAPPA KE,   3300.00,05.10.20,         0@
+   N+,PIGMI,4002161            ,         0,CHANDU MALLIKARJUN G,    400.00,17.10.20,         0@
+   N+,PIGMI,4002163            ,         0,SANJU APPASAB JADAV ,    350.00,19.10.20,         0@
+   N+,PIGMI,4002165            ,         0,MARK BHIMAPPA KENCHA,    250.00,24.10.20,         0@
+   N+,PIGMI,4002169            ,         0,LAKKAPPA ALLAPPA HOS,    600.00,27.10.20,         0@
+   N+,PIGMI,4002170            ,         0,GURUNATH MARUTI KAMB,     50.00,30.10.20,         0@
+   N+,PIGMI,4002171            ,         0,MAHALING BASAPPA NID,     10.00,30.10.20,         0@
+   N+,PIGMI,4002172            ,         0,KENCHAPPA SIDRAMAPPA,    680.00,02.11.20,         0@
+   N+,PIGMI,4002178            ,         0,LAXMAN LAXMAN KURIMA,     20.00,06.01.21,         0@
+   N+,PIGMI,4002179            ,         0,VIKRANT TANAJI BHOSA,  14200.00,06.01.21,         0@
+   N+,PIGMI,4002182            ,         0,MOUNESH CHANDRAKANT ,  18000.00,06.01.21,         0@
+   N+,PIGMI,4002183            ,         0,SAIPALI MAIBUBA ATTA,    400.00,07.01.21,         0@
+   N+,PIGMI,4002185            ,         0,MAHANTESH RAYAPPA KA,    140.00,07.01.21,         0@
+   N+,PIGMI,4002194            ,         0,BHIMASHI YALLAPPA BA,    550.00,08.01.21,         0@
+   N+,PIGMI,4002197            ,         0,YALLAVVA KALLAPPA HU,   4000.00,08.01.21,         0@
+   N+,PIGMI,4002201            ,         0,SACHIN JEEVAPPA VANA,   2700.00,08.01.21,         0@
+   N+,PIGMI,4002202            ,         0,HUSENSAB NABISAB NAD,   4000.00,08.01.21,         0@
+   N+,PIGMI,4002205            ,         0,BASAVARAJ RAMAPPA AR,   1800.00,11.01.21,         0@
+   N+,PIGMI,4002207            ,         0,VITTAL SATTEPPA NAIK,    450.00,11.01.21,         0@
+   N+,PIGMI,4002214            ,         0,SHRISHAIL SHANKAR MA,   1000.00,15.01.21,         0@
+   N+,PIGMI,4002216            ,         0,SIDDAPPA YALLAPPA MA,     30.00,19.01.21,         0@
+   N+,PIGMI,4002224            ,         0,IRAPPA RACHAPPA MALA,    320.00,01.02.21,         0@
+   N+,PIGMI,4002225            ,         0,NEERIKSHA LAKKAPPA H,   1390.00,05.02.21,         0@
+   N+,PIGMI,4002226            ,         0,GOURAVVA KADAPPA KUT,  19000.00,05.02.21,         0@
+   N+,PIGMI,4002228            ,         0,KALPANA SHANKAR KENC,    700.00,12.02.21,         0@
+   N+,PIGMI,4002230            ,         0,KIRANA RAMAPPA MALED,   1100.00,12.02.21,         0@
+   N+,PIGMI,4002232            ,         0,BALAPPA SADASHIV MAL,    250.00,22.02.21,         0@
+   N+,PIGMI,4002234            ,         0,BASAVVA RANGAPPA KEN,    510.00,26.02.21,         0@
+   N+,PIGMI,4002236            ,         0,KENISKER TULAJARAM M,    400.00,02.03.21,         0@
+   N+,PIGMI,4002237            ,         0,SADASHIVA SHRISHAIL ,  15450.00,07.03.21,         0@
+   N+,PIGMI,4002241            ,         0,SATTEPPA BHIMAPPA KA,    230.00,26.03.21,         0@
+   N+,PIGMI,4002243            ,         0,KASTURI SIDDAPPA NAN,    400.00,30.03.21,         0@
+   N+,PIGMI,4002249            ,         0,SIDDAVVA MARUTI BAND,   4100.00,09.04.21,         0@
+   N+,PIGMI,4002251            ,         0,MALLIKARJUN CHANDRAS,    250.00,09.04.21,         0@
+   N+,PIGMI,4002253            ,         0,BASAPPA SIDDALINGAPP,     20.00,15.04.21,         0@
+   N+,PIGMI,4002254            ,         0,JOSHAPPA KEMPANNA KA,    500.00,20.04.21,         0@
+   N+,PIGMI,4002257            ,         0,BHIMAPPA RAMAPPA HOS,    400.00,23.06.21,         0@
+   N+,PIGMI,4002261            ,         0,MAHADEV SHRIKANTA SA,   2150.00,27.06.21,         0@
+   N+,PIGMI,4002265            ,         0,BHIMASHI HANAMANT KA,  18750.00,06.08.21,         0@
+   N+,PIGMI,4002270            ,         0,PRASHANT RAMACHANDRA,  18520.00,25.08.21,         0@
+   N+,PIGMI,4002271            ,         0,ALISAB KHADIRSAB ATT,    400.00,01.09.21,         0@
+   N+,PIGMI,4002272            ,         0,MAHADEVI SHIVAMURTI ,    500.00,01.09.21,         0@
+   N+,PIGMI,4002273            ,         0,ASHOK KALLAPPA UPPAR,   1700.00,03.09.21,         0@
+   N+,PIGMI,4002274            ,         0,SIDDAVVA HANAMANT BA,   1440.00,08.09.21,         0@
+   N+,PIGMI,4002275            ,         0,MUTTEPPA JANAPPA JUT,    250.00,23.09.21,         0@
+   N+,PIGMI,4002276            ,         0,RAMALING CHANDAN PAT,   3090.00,23.09.21,         0@
+   N+,PIGMI,4002283            ,         0,DASAPPA KENCHAPPA NA,  14000.00,30.10.21,         0@
+   N+,PIGMI,4002284            ,         0,ARJUN ADIVEPPA NANVI,   1200.00,10.11.21,         0@
+   N+,PIGMI,4002287            ,         0,CHANDAVVA SHIVANAND ,    480.00,16.11.21,         0@
+   N+,PIGMI,4002290            ,         0,BASAVARAJ BHARAMAPPA,  34000.00,25.11.21,         0@
+   N+,PIGMI,4002291            ,         0,DILIP LAXMAN HARIJAN,   5700.00,25.11.21,         0@
+   N+,PIGMI,4002293            ,         0,MAHANTESH KALLAPPA K,     50.00,02.12.21,         0@
+   N+,PIGMI,4002295            ,         0,MANIKANTH HANAMANT  ,  18100.00,04.12.21,         0@
+   N+,PIGMI,4002296            ,         0,JAYALAXMI SHIVASHANK,  27850.00,16.12.21,         0@
+   N+,PIGMI,4002298            ,         0,PRAKASH MAHADEV MADI,   8250.00,28.12.21,         0@
+   N+,PIGMI,4002299            ,         0,BASAVARAJ SHIVALING ,   4000.00,10.01.22,         0@
+   N+,PIGMI,4002300            ,         0,MAHADEVI SOMANING SH,  10150.00,12.01.22,         0@
+   N+,PIGMI,4002302            ,         0,SAMARTA BHIMAPPA HOS,   3550.00,18.01.22,         0@
+   N+,PIGMI,4002303            ,         0,SANJU YAMANAPPA KARA,   5600.00,20.01.22,         0@
+   N+,PIGMI,4002304            ,         0,BHIMAPPA SHIVALINGAP,    100.00,20.01.22,         0@
+   N+,PIGMI,4002305            ,         0,CHANDRIKA ALAGOND YA,   1110.00,24.01.22,         0@
+   N+,PIGMI,4002306            ,         0,SHIVAKKA SANNAMALLAP,   6380.00,24.01.22,         0@
+   N+,PIGMI,4002309            ,         0,SHIVAKKA SANNAMALLAP,    170.00,31.01.22,         0@
+   N+,PIGMI,4002310            ,         0,PRITI ALAGOND YARAGA,   1190.00,05.02.22,         0@
+   N+,PIGMI,4002311            ,         0,AJITA ADAPPA PATTANA,   7050.00,14.02.22,         0@
+   N+,PIGMI,4002312            ,         0,BHIMAGOUD SHIVAPPA H,  51000.00,14.02.22,         0@
+   N+,PIGMI,4002313            ,         0,SATISH RAKESH AIDAMA,   4800.00,27.02.22,         0@
+   N+,PIGMI,4002314            ,         0,MAHADEV BASAPPA KARA,   2200.00,05.03.22,         0@
+   N+,PIGMI,4002315            ,         0,JAGADEESH MALLIKARJU,    100.00,05.03.22,         0@
+   N+,PIGMI,4002316            ,         0,SIDDAPPA SHANKAR KAL,   6400.00,05.03.22,         0@
+   N+,PIGMI,4002317            ,         0,SANVAKKA NINGAPPA BA,    140.00,05.03.22,         0@
+   N+,PIGMI,4002318            ,         0,SHOBHA SHIVAPPA DODD,   3500.00,07.03.22,         0@
+   N+,PIGMI,4002319            ,         0,RUKMAVVA UDDAPPA MAR,   1000.00,07.03.22,         0@
+   N+,PIGMI,4002321            ,         0,CHETAN KUMAR BHOSALE,   3150.00,11.03.22,         0@
+   N+,PIGMI,4002323            ,         0,BHIMAGOUD SHIVAPPA H,  16500.00,30.03.22,         0@
+   N+,PIGMI,4002324            ,         0,NAGAPPA BASAPPA BETA,    270.00,31.03.22,         0@
+   N+,PIGMI,4002325            ,         0,VINAYAK  RUDRAPPA KU,   2900.00,02.04.22,         0@
+   N+,PIGMI,4002326            ,         0,BASAYYA SIDDALINGAYY,   1000.00,07.04.22,         0@
+   N+,PIGMI,4002327            ,         0,SAMIKSHA SIDDAPPA BE,    780.00,13.04.22,         0@
+   N+,PIGMI,4002328            ,         0,VASANTA IRAPPA PATTA,    430.00,14.04.22,         0@
+   N+,PIGMI,4002329            ,         0,JAHIDA ALISAB ATTAR ,    640.00,15.04.22,         0@
+   N+,PIGMI,4002330            ,         0,DHANANJAY RAJASHEKHA,   3990.00,16.04.22,         0@
+   N+,PIGMI,4002331            ,         0,RAVI BASAVANTA DEVAR,   3200.00,30.04.22,         0@
+   N+,PIGMI,4002332            ,         0,ALAGOUD CHANAGOUDA Y,   1200.00,29.04.22,         0@
+   N+,PIGMI,4002333            ,         0,GEETA MUTTEPPA HADAK,   5000.00,05.05.22,         0@
+   N+,PIGMI,4002334            ,         0,KUMAR LAXMAN BHOSALE,     50.00,06.05.22,         0@
+   N+,PIGMI,4002335            ,         0,SHANTAVVA CHIDANANDA,    300.00,17.05.22,         0@
+   N+,PIGMI,4002336            ,         0,ANASUYA ISWAR SONDUR,   3025.00,16.05.22,         0@
+   N+,PIGMI,4002337            ,         0,SANGAVVA CHANGOUDA Y,   1250.00,20.05.22,         0@
