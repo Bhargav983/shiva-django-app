@@ -1,39 +1,11 @@
-
-<h5 style="color:red"> Here you Upload Excel / Dat / Txt </h5>
-<form action="/uploadExcel/" method="POST" enctype="multipart/form-data">
-    {% csrf_token %}
-    {% csrf_token %}
-    <input type="file"
-           title="Upload excel file"
-           name="excel_file"
-           style="border: 1px solid black; padding: 5px;"
-           required="required">
-    <p>
-    <input type="submit"
-           value="Upload"
-           style="border: 1px solid green; padding:5px; border-radius: 2px; cursor: pointer;">  </form>
-
-  <p></p>
-
-        <hr>
-
-        <!-- <div>
-            {% for message in messages %}
-                <h3> {{message}}  </h3>
-            {% endfor %}
-            </div>  -->
-
-<!-- 
-{% if check == 1 %} 
-      <div>
-     {% for message in messages %}
-         <h3> {{message}}  </h3>
-     {% endfor %}
-     </div> 
-
-{% endif %}
-{% if check == 0 %} 
-     <h1>  Failed ...to insert data  to database .</h1>  
-{% else %}
-{% endif %} -->
-
+<section class="tool-card" aria-labelledby="upload-title">
+<div class="tool-icon"><i class="fa fa-cloud-upload"></i></div>
+<h2 id="upload-title">Upload account data</h2>
+<p>Import a new Excel, DAT, or text file into the collection workspace.</p>
+<form action="/uploadExcel/" method="post" enctype="multipart/form-data">
+{% csrf_token %}
+<label for="excel-file">Choose your data file</label>
+<input id="excel-file" type="file" name="excel_file" accept=".xlsx,.xls,.dat,.txt" required>
+<button type="submit"><i class="fa fa-upload"></i>&nbsp; Upload file</button>
+</form>
+</section>

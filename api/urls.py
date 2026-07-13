@@ -61,6 +61,7 @@ urlpatterns = [
     
     path('agents/', views.agents, name='agents'),
     path('agents/create/', views.create_agent, name='create-agent'),
+    path('agents/validate-unique/', views.validate_agent_unique, name='validate-agent-unique'),
     path('agents/update/<int:agent_id>/', views.update_agent, name='update-agent'),
     path('agents/delete/<int:agent_id>/', views.delete_agent, name='delete-agent'),
     path("update-sub/<int:agent_id>/", views.update_subscription, name="update-subscription"),

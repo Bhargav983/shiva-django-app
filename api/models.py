@@ -1,4 +1,5 @@
 from django.db import models
+from django.db.models.functions import Lower
 
 # Create your models here.
 
@@ -58,6 +59,13 @@ class agent(models.Model):
     subscription_date = models.CharField(max_length=100, null=True, blank=True)
     subscription_period = models.CharField(max_length=100, null=True, blank=True)
     license_end_date = models.CharField(max_length=50, null=True, blank=True)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(Lower("username"), name="agent_username_ci_unique"),
+            models.UniqueConstraint(Lower("email"), name="agent_email_ci_unique"),
+            models.UniqueConstraint(fields=["mobile"], name="agent_mobile_unique"),
+        ]
     
     def _str_(self):
         return self.first_name

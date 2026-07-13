@@ -1,190 +1,82 @@
 {% load static %}
-{% static "images" as baseUrl %}
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-	<title>Blogic IT Solutions</title>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="description" content="Blogic IT Solutions template project">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" type="text/css" href="{% static 'styles/bootstrap4/bootstrap.min.css' %}">
-	<link href="{% static 'plugins/font-awesome-4.7.0/css/font-awesome.min.css' %}" rel="stylesheet" type="text/css">
-	<link rel="stylesheet" type="text/css" href="{% static 'plugins/OwlCarousel2-2.2.1/owl.carousel.css' %}">
-	<link rel="stylesheet" type="text/css" href="{% static 'plugins/OwlCarousel2-2.2.1/owl.theme.default.css' %}">
-	<link rel="stylesheet" type="text/css" href="{% static 'plugins/OwlCarousel2-2.2.1/animate.css' %}">
-	<link rel="stylesheet" type="text/css" href="{% static 'styles/main_styles.css' %}">
-	<link rel="stylesheet" type="text/css" href="{% static 'styles/responsive.css' %}">
-	
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Mobile-first collection management by B-Logic IT Solutions">
+<title>B-Logic IT Solutions | Smarter Collections</title>
+<link rel="stylesheet" href="{% static 'plugins/font-awesome-4.7.0/css/font-awesome.min.css' %}">
+<style>
+:root{--ink:#17213a;--muted:#68728a;--primary:#3157d5;--green:#23987f;--line:#dce2ee;--surface:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:#f7f9fd}a{color:inherit}
+.site-header{position:relative;z-index:10;width:min(1180px,calc(100% - 40px));height:82px;margin:auto;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:750;text-decoration:none;letter-spacing:-.02em}.brand-mark{width:38px;height:38px;display:grid;place-items:center;color:#fff;border-radius:12px;background:linear-gradient(135deg,#3157d5,#5978ea);box-shadow:0 8px 18px rgba(49,87,213,.25)}
+.nav{display:flex;align-items:center;gap:30px}.nav a,.nav button{color:#536078;font:650 14px inherit;text-decoration:none}.nav a:hover,.nav button:hover,.nav a[aria-current]{color:var(--primary)}.contact-trigger{padding:0;border:0;background:none;cursor:pointer}.nav-cta{padding:11px 17px!important;color:#fff!important;border-radius:11px;background:var(--primary);box-shadow:0 8px 18px rgba(49,87,213,.2)}.welcome{color:var(--muted);font-size:14px}.welcome strong{color:var(--ink)}
+.hero{position:relative;min-height:calc(100vh - 82px);overflow:hidden;background:radial-gradient(circle at 7% 15%,rgba(83,112,236,.16),transparent 29rem),radial-gradient(circle at 93% 82%,rgba(40,176,160,.14),transparent 31rem)}
+.hero-inner{width:min(1180px,calc(100% - 40px));min-height:calc(100vh - 82px);margin:auto;padding:65px 0 90px;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(390px,.78fr);align-items:center;gap:clamp(48px,7vw,100px)}
+.eyebrow{display:flex;align-items:center;gap:9px;margin:0 0 19px;color:var(--primary);font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:2px;background:currentColor}
+h1{margin:0;max-width:680px;font-size:clamp(46px,6vw,76px);line-height:1.01;letter-spacing:-.065em}.gradient-word{color:var(--primary)}.hero-copy{max-width:590px;margin:25px 0 0;color:var(--muted);font-size:18px;line-height:1.7}
+.hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:34px}.button{min-height:52px;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:0 22px;border:1px solid var(--line);border-radius:13px;background:#fff;font-size:15px;font-weight:750;text-decoration:none;transition:.2s}.button:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(31,46,82,.1)}.button-primary{color:#fff;border-color:transparent;background:linear-gradient(135deg,var(--primary),#4d70e2);box-shadow:0 12px 25px rgba(49,87,213,.25)}
+.metrics{display:flex;gap:35px;margin-top:45px}.metric strong{display:block;font-size:22px;letter-spacing:-.03em}.metric span{color:var(--muted);font-size:12px}
+.phone-stage{position:relative;min-height:540px;display:grid;place-items:center}.orbit{position:absolute;width:480px;height:480px;border:1px solid rgba(49,87,213,.12);border-radius:50%}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(49,87,213,.1);border-radius:50%}.orbit:before{inset:55px}.orbit:after{inset:112px}
+.phone{position:relative;width:272px;padding:12px;border-radius:38px;background:#18213a;box-shadow:0 35px 75px rgba(31,46,82,.28);transform:rotate(2deg)}.phone-screen{min-height:500px;padding:20px;border-radius:29px;background:linear-gradient(165deg,#f8faff,#eef3ff)}.phone-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;font-size:12px;font-weight:800}.phone-avatar{width:36px;height:36px;display:grid;place-items:center;color:#fff;border-radius:11px;background:var(--primary)}.phone h3{margin:0;font-size:21px}.phone p{margin:5px 0 20px;color:var(--muted);font-size:12px}.balance-card{padding:19px;color:#fff;border-radius:18px;background:linear-gradient(135deg,#3157d5,#5a7bea);box-shadow:0 14px 28px rgba(49,87,213,.24)}.balance-card span{font-size:11px;opacity:.8}.balance-card strong{display:block;margin-top:5px;font-size:26px}.phone-row{display:flex;align-items:center;gap:12px;margin-top:12px;padding:13px;border:1px solid #e2e7f2;border-radius:14px;background:#fff}.phone-row i{width:34px;height:34px;display:grid;place-items:center;color:var(--green);border-radius:10px;background:#e9f7f3}.phone-row strong{display:block;font-size:12px}.phone-row small{color:var(--muted)}
+.float-card{position:absolute;z-index:2;display:flex;align-items:center;gap:10px;padding:13px 16px;border:1px solid rgba(220,226,238,.8);border-radius:14px;background:rgba(255,255,255,.92);box-shadow:0 17px 35px rgba(31,46,82,.12);font-size:12px;font-weight:750;backdrop-filter:blur(12px)}.float-card i{color:var(--green)}.float-one{left:0;top:100px}.float-two{right:-5px;bottom:95px}
+.workspace{min-height:calc(100vh - 82px);padding:64px 0 90px;background:radial-gradient(circle at 90% 10%,rgba(83,112,236,.12),transparent 28rem),#f7f9fd}.workspace-inner{width:min(1040px,calc(100% - 40px));margin:auto}.workspace-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:30px}.workspace-head h1{font-size:clamp(38px,5vw,56px)}.workspace-head p{max-width:500px;margin:12px 0 0;color:var(--muted);line-height:1.6}.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.tool-card{padding:30px;border:1px solid var(--line);border-radius:22px;background:#fff;box-shadow:0 18px 45px rgba(31,46,82,.08)}.tool-icon{width:48px;height:48px;display:grid;place-items:center;margin-bottom:22px;color:var(--primary);border-radius:14px;background:#eef2ff}.tool-card h2{margin:0 0 7px;font-size:22px}.tool-card p{margin:0 0 24px;color:var(--muted);font-size:14px;line-height:1.55}.tool-card label{display:block;margin-bottom:8px;font-size:13px;font-weight:700}.tool-card input[type=file],.tool-card select{width:100%;min-height:52px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fbfcff;font:inherit}.tool-card button{width:100%;height:50px;margin-top:16px;color:#fff;border:0;border-radius:12px;background:var(--primary);font:700 14px inherit;cursor:pointer}.status-message{grid-column:1/-1;padding:16px;border-radius:13px;background:#edf8f5;color:#176b5a}
+.mobile-nav{display:none}
+.contact-dialog{width:min(720px,calc(100% - 28px));padding:0;overflow:hidden;color:var(--ink);border:0;border-radius:24px;background:#fff;box-shadow:0 32px 90px rgba(23,33,58,.28)}.contact-dialog::backdrop{background:rgba(17,25,45,.58);backdrop-filter:blur(5px)}.contact-modal-head{position:relative;padding:28px 34px 24px;color:#fff;background:linear-gradient(135deg,#284cc3,#4e70df)}.contact-modal-head .eyebrow{margin-bottom:12px;color:#dce5ff}.contact-modal-head h2{margin:0;font-size:29px;letter-spacing:-.04em}.contact-modal-head p{max-width:530px;margin:10px 0 0;color:#e4e9fb;line-height:1.55}.modal-close{position:absolute;top:22px;right:22px;width:40px;height:40px;color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:12px;background:rgba(255,255,255,.1);font-size:18px;cursor:pointer}.modal-close:hover{background:rgba(255,255,255,.2)}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:20px 24px 10px}.contact-card{display:grid;grid-template-columns:38px 1fr;column-gap:12px;align-items:start;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#fbfcff}.contact-card-wide{grid-column:1/-1}.contact-card>i{grid-row:1/3;width:36px;height:36px;display:grid;place-items:center;margin:0;color:var(--primary);border-radius:10px;background:#edf1ff}.contact-card h3{grid-column:2;margin:0 0 4px;font-size:14px}.contact-card address,.contact-card p{grid-column:2;margin:0;color:var(--muted);font-size:13px;font-style:normal;line-height:1.5}.contact-card a{color:var(--ink);font-weight:700;text-decoration:none}.contact-card a:hover{color:var(--primary)}.hours{display:inline-flex;align-items:center;gap:7px;margin-top:4px!important;color:#237562!important;font-size:12px!important;font-weight:700}.contact-actions{display:flex;gap:10px;padding:10px 24px 24px}.contact-actions a{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--line);border-radius:12px;font-size:14px;font-weight:750;text-decoration:none}.contact-actions .primary-contact{color:#fff;border-color:var(--primary);background:var(--primary)}body.modal-open{overflow:hidden}@media(max-width:600px){.contact-modal-head{padding:22px 20px 18px}.contact-modal-head .eyebrow{margin-bottom:8px}.contact-modal-head h2{max-width:260px;font-size:24px}.contact-modal-head p{margin-top:7px;font-size:13px}.modal-close{top:14px;right:14px}.contact-grid{grid-template-columns:1fr;gap:8px;padding:12px}.contact-card-wide{grid-column:auto}.contact-card{padding:10px 12px}.contact-actions{padding:4px 12px 14px;gap:8px}.contact-actions a{min-height:44px;font-size:13px}}
+@media(max-width:900px){.nav{gap:17px}.nav-link{display:none}.hero-inner{grid-template-columns:1fr;text-align:center}.eyebrow{justify-content:center}.hero-copy{margin-left:auto;margin-right:auto}.hero-actions,.metrics{justify-content:center}.phone-stage{min-height:570px}.tool-grid{grid-template-columns:1fr}}
+@media(max-width:540px){.site-header,.hero-inner,.workspace-inner{width:calc(100% - 28px)}.site-header{height:70px}.brand{font-size:16px}.welcome{display:none}.nav{gap:10px}.nav-cta{padding:10px 13px!important}.hero-inner{min-height:calc(100vh - 70px);padding:48px 0 60px}h1{font-size:46px}.hero-copy{font-size:16px}.metrics{gap:20px}.phone-stage{min-height:510px}.phone{width:245px}.phone-screen{min-height:450px}.orbit{width:390px;height:390px}.float-card{display:none}.workspace{padding-top:42px}.workspace-head{display:block}.tool-card{padding:24px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
 </head>
-
 <body>
-
-	<div class="super_container">
-
-		<!-- Header -->
-
-		<header class="header">
-			<div class="container">
-				<div class="row">
-					<div class="col">
-						<div class="header_content d-flex flex-row align-items-center justify-content-start">
-							<div class="header_content_inner d-flex flex-row align-items-end justify-content-start">
-								<div class="logo"><a href="index.html" style="color:black">B-Logic IT Solutions</a></div>
-								<nav class="main_nav">
-									<ul class="d-flex flex-row align-items-start justify-content-start">
-
-										<li class="active"><a href="index.html" style="color:black">Home</a></li>
-
-										<li><a href="contact.html" style="color:black">Contact</a></li>
-										{% if is_admin %}
-										<li><a href="/register" style="color:black">Register</a></li>
-										{% endif %}
-										{% if is_login %}
-										<li style="color: blue;">Hello, {{first_name}}</li>
-										<li><a href="/logout" style="color:black">Logout</a></li>
-										{% else %}	
-										
-										<li><a href="/login" style="color:black">Admin Login</a></li>
-										{% endif %}
-
-
-									</ul>
-								</nav>
-								<div class="header_phone ml-auto" style="color:black;margin-bottom:39px">Call us:&nbsp;&nbsp;9880211566</div>
-
-								<!-- Hamburger -->
-
-								<div class="hamburger ml-auto" >
-									<i class="fa fa-bars " aria-hidden="true"></i>
-								</div>
-
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="header_social d-flex flex-row align-items-center justify-content-start">
-				<ul class="d-flex flex-row align-items-start justify-content-start">
-					<li><a href="#"><i class="fa fa-pinterest" aria-hidden="true"></i></a></li>
-					<li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
-					<li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
-					<li><a href="#"><i class="fa fa-dribbble" aria-hidden="true"></i></a></li>
-					<li><a href="#"><i class="fa fa-behance" aria-hidden="true"></i></a></li>
-					<li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
-				</ul>
-			</div>
-		</header>
-
-		<!-- Menu -->
-
-		<div class="menu">
-			<div class="menu_header d-flex flex-row align-items-center justify-content-start">
-				<div class="menu_logo"><a href="index.html">B-Logic IT Solutions</a></div>
-				<div class="menu_close_container ml-auto">
-					<div class="menu_close">
-						<div></div>
-						<div></div>
-					</div>
-				</div>
-			</div>
-			<div class="menu_content">
-				<ul>
-					<li><a href="inex.html">Home</a></li>
-
-					{% if is_login %}
-					<li style="color: blue;">Hello, {{first_name}}</li>
-					<li><a href="/logout" style="color:black">Logout</a></li>
-					{% else %}	
-					<li><a href="/register" style="color:black">Register</a></li>
-					<li><a href="/login" style="color:black">Login</a></li>
-					{% endif %}
-
-					<li><a href="about.html">About us</a></li>
-					<li><a href="#">Services</a></li>
-					<li><a href="news.html">News</a></li>
-					<li><a href="contact.html">Contact</a></li>
-				</ul>
-			</div>
-			<div class="menu_social">
-				<div class="menu_phone ml-auto">Call us:9591753949</div>
-				<ul class="d-flex flex-row align-items-start justify-content-start">
-					<li><a href="#"><i class="fa fa-pinterest" aria-hidden="true"></i></a></li>
-					<li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
-					<li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
-					<li><a href="#"><i class="fa fa-dribbble" aria-hidden="true"></i></a></li>
-					<li><a href="#"><i class="fa fa-behance" aria-hidden="true"></i></a></li>
-					<li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
-				</ul>
-			</div>
-			
-		</div>
-
-		<!-- Home -->
-
-		<div class="home">
-
-			<!-- Home  -->
-				<div class="owl-carousel owl-theme home_slider">
-
-					<!-- Slide -->
-					<div class="owl-item">
-						<div class="background_image"
-							style="background-image:url(static 'images/homeslider.jpg' %)"></div>
-						<div class="home_slider_content_container">
-							<div class="container">
-								<div class="row">
-									<div class="col">
-										{% if is_login %}
-											{% include "uploadExcel.html" %}
-											<!-- {% include "uploadDat.html" %} -->
-											{% include "downloadExcel.html" %}
-										{% else %}	
-										<div class="home_slider_content">
-											
-											<div class="home_title" >
-												<h2 style="color:blue">Collect through     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </h2>
-												<h2 style="color:black"> Mobile App &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h2>
-											</div>
-										</div>
-										{% endif %}
-										
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-
-				</div>
-
-				<!-- <div class="home_page_nav">
-					<ul class="d-flex flex-column align-items-end justify-content-end">
-						<li><a href="#" data-scroll-to="#destinations">Offers<span>01</span></a></li>
-						<li><a href="#" data-scroll-to="#testimonials">Testimonials<span>02</span></a></li>
-						<li><a href="#" data-scroll-to="#news">Latest<span>03</span></a></li>
-					</ul>
-				</div> -->
-			<!-- </div> -->
-		
-		<!-- Intro -->
-
-		<!-- Destinations -->
-		<!-- Testimonials -->
-		<!-- Footer -->
-
-						</div>
-
-						<script src="{% static 'js/jquery-3.2.1.min.js' %}">
-						</script>
-						<script src="{% static 'styles/bootstrap4/popper.js' %}"></script>
-						<script src="{% static 'styles/bootstrap4/bootstrap.min.js' %}"></script>
-						<script src="{% static 'plugins/OwlCarousel2-2.2.1/owl.carousel.js' %}"></script>
-						<script src="{% static 'plugins/Isotope/isotope.pkgd.min.js' %}"></script>
-						<script src="{% static 'plugins/scrollTo/jquery.scrollTo.min.js' %}"></script>
-						<script src="{% static 'plugins/easing/easing.js' %}"></script>
-						<script src="{% static 'plugins/parallax-js-master/parallax.min.js' %}"></script>
-						<script src="{% static 'js/custom.js' %}"></script>
-</body>
-
-</html>
+<header class="site-header">
+<a class="brand" href="/" aria-label="B-Logic IT Solutions home"><span class="brand-mark">B</span><span>B-Logic IT Solutions</span></a>
+<nav class="nav" aria-label="Main navigation">
+<a class="nav-link" href="/" aria-current="page">Home</a>
+<button class="nav-link contact-trigger" type="button" aria-haspopup="dialog">Contact</button>
+{% if is_admin %}<a class="nav-link" href="/register">Register</a>{% endif %}
+{% if is_login %}<span class="welcome">Hello, <strong>{{ first_name }}</strong></span><a class="nav-cta" href="/logout">Logout</a>
+{% else %}<a class="nav-cta" href="/login">Agent Login</a>{% endif %}
+</nav></header>
+{% if is_login %}
+<main class="workspace"><div class="workspace-inner">
+<div class="workspace-head"><div><p class="eyebrow">Agent workspace</p><h1>Good to see you, {{ first_name }}.</h1><p>Upload account data or prepare collection reports from one focused workspace.</p></div></div>
+<div class="tool-grid">{% include "uploadExcel.html" %}{% include "downloadExcel.html" %}</div>
+</div></main>
+{% else %}
+<main class="hero"><div class="hero-inner">
+<section><p class="eyebrow">Mobile-first collection management</p><h1>Collections made <span class="gradient-word">simpler.</span> Results made clearer.</h1>
+<p class="hero-copy">Give your field agents a faster way to manage accounts, record collections, and keep daily reports accurate--all from one connected workspace.</p>
+<div class="hero-actions"><a class="button button-primary" href="/login">Access agent workspace <i class="fa fa-arrow-right"></i></a><button class="button contact-trigger" type="button" aria-haspopup="dialog"><i class="fa fa-phone"></i> Talk to our team</button></div>
+<div class="metrics"><div class="metric"><strong>One place</strong><span>for agent workflows</span></div><div class="metric"><strong>Real time</strong><span>collection visibility</span></div><div class="metric"><strong>Mobile ready</strong><span>wherever work happens</span></div></div>
+</section>
+<section class="phone-stage" aria-label="Mobile collection dashboard preview"><div class="orbit"></div><div class="float-card float-one"><i class="fa fa-check-circle"></i> Payment recorded</div>
+<div class="phone"><div class="phone-screen"><div class="phone-top"><span>9:41</span><span class="phone-avatar">B</span></div><h3>Good morning</h3><p>Here is today's collection summary.</p>
+<div class="balance-card"><span>TODAY'S COLLECTION</span><strong>Rs.  48,250</strong></div>
+<div class="phone-row"><i class="fa fa-users"></i><div><strong>24 accounts visited</strong><small>8 remaining today</small></div></div>
+<div class="phone-row"><i class="fa fa-line-chart"></i><div><strong>82% target reached</strong><small>On track for the day</small></div></div>
+<div class="phone-row"><i class="fa fa-file-text"></i><div><strong>Report ready</strong><small>Updated just now</small></div></div>
+</div></div><div class="float-card float-two"><i class="fa fa-shield"></i> Secure agent access</div></section>
+</div></main>
+{% endif %}
+<dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-title">
+<div class="contact-modal-head"><button class="modal-close" type="button" aria-label="Close contact details"><i class="fa fa-times" aria-hidden="true"></i></button>
+<p class="eyebrow">We are here to help</p><h2 id="contact-title">Contact B Logic IT Solutions</h2><p>Choose the right channel below and our team will help you with product, account, or technical questions.</p></div>
+<div class="contact-grid">
+<section class="contact-card contact-card-wide"><i class="fa fa-map-marker" aria-hidden="true"></i><h3>Our address</h3><address><strong>B Logic IT Solutions</strong><br>Kalmeshwar Circle,<br>Mudalgi, Karnataka - 591312</address></section>
+<section class="contact-card"><i class="fa fa-phone" aria-hidden="true"></i><h3>Contact numbers</h3><p><a href="tel:+919880211566">+91 98802 11566</a><br><a href="tel:+919591753949">+91 95917 53949</a></p></section>
+<section class="contact-card"><i class="fa fa-life-ring" aria-hidden="true"></i><h3>Customer support</h3><p><a href="tel:+917338425898">+91 73384 25898</a></p><p class="hours"><i class="fa fa-clock-o" aria-hidden="true" style="all:unset"></i> Mon - Sat: 10:00 AM - 6:00 PM</p></section>
+<section class="contact-card contact-card-wide"><i class="fa fa-envelope" aria-hidden="true"></i><h3>Email address</h3><p><a href="mailto:info@blogicit.com">info@blogicit.com</a><br><a href="mailto:support@blogicit.com">support@blogicit.com</a></p></section>
+</div>
+<div class="contact-actions"><a class="primary-contact" href="tel:+917338425898"><i class="fa fa-phone"></i> Call support</a><a href="mailto:support@blogicit.com"><i class="fa fa-envelope"></i> Email support</a></div>
+</dialog>
+<script>
+(function(){var d=document.getElementById('contact-dialog'),triggers=document.querySelectorAll('.contact-trigger'),close=d.querySelector('.modal-close'),last=null;
+function openDialog(e){last=e.currentTarget;d.showModal();document.body.classList.add('modal-open');close.focus()}
+function closeDialog(){d.close();document.body.classList.remove('modal-open');if(last)last.focus()}
+triggers.forEach(function(t){t.addEventListener('click',openDialog)});close.addEventListener('click',closeDialog);
+d.addEventListener('click',function(e){if(e.target===d)closeDialog()});d.addEventListener('close',function(){document.body.classList.remove('modal-open')});
+}());
+</script>
+</body></html>

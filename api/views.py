@@ -1160,7 +1160,8 @@ def saveReport1(request):
 
 
 from django.contrib.auth.hashers import check_password
-from django.views.decorators.csrf import csrf_exempt
+from django.views.decorators.cache import never_cache
+from django.views.decorators.csrf import csrf_exempt, ensure_csrf_cookie
 
 
 def admindashboard(request):
@@ -1174,9 +1175,16 @@ def admindashboard(request):
     admin_data = admindata.objects.get(username=username)
 
     
-    return render(request, 'admindashboard.html', {'admin_data': admin_data})
+    context = {
+        'admin_data': admin_data,
+        'total_agents': agent.objects.count(),
+        'total_banks': agent.objects.values('bank').distinct().count(),
+    }
+    return render(request, 'admindashboard.html', context)
 
 
+@never_cache
+@ensure_csrf_cookie
 def adminlogin(request):
     if request.method == 'POST':        
         username = request.POST.get('username')
@@ -1287,9 +1295,10 @@ def agent_details(request, agent_id):
     current_subscription = subscription_history.first()
 
     context = {
+        'admin_data': admindata.objects.get(username=request.session['admin_username']),
         'agent': agent_data,
         'subscription_history': subscription_history,
-        'current_subscription': current_subscription,   # ✅ THIS WAS MISSING
+        'current_subscription': current_subscription,
     }
 
     return render(request, 'agentdata.html', context)
@@ -1302,6 +1311,48 @@ import traceback
 from django.shortcuts import redirect
 from django.contrib import messages
 from django.contrib.auth.hashers import make_password
+from django.db import IntegrityError, transaction
+
+def _agent_duplicate_error(username, email, mobile, exclude_id=None):
+    agents = agent.objects.all()
+    if exclude_id is not None:
+        agents = agents.exclude(pk=exclude_id)
+    if agents.filter(username__iexact=username).exists():
+        return "Username already exists. Please use a different username."
+    if agents.filter(email__iexact=email).exists():
+        return "Email already exists. Please use a different email address."
+    if agents.filter(mobile=mobile).exists():
+        return "Mobile number already exists. Please use a different mobile number."
+    return None
+
+def validate_agent_unique(request):
+    if 'admin_username' not in request.session:
+        return JsonResponse({"available": False, "message": "Your admin session has expired."}, status=401)
+
+    field = request.GET.get("field", "").strip()
+    value = request.GET.get("value", "").strip()
+    exclude_id = request.GET.get("exclude_id", "").strip()
+
+    field_config = {
+        "username": ("username__iexact", "Username"),
+        "email": ("email__iexact", "Email address"),
+        "mobile": ("mobile", "Mobile number"),
+    }
+    if field not in field_config:
+        return JsonResponse({"available": False, "message": "Invalid field."}, status=400)
+    if not value:
+        return JsonResponse({"available": False, "message": f"{field_config[field][1]} is required."})
+
+    agents = agent.objects.all()
+    if exclude_id.isdigit():
+        agents = agents.exclude(pk=int(exclude_id))
+
+    lookup, label = field_config[field]
+    exists = agents.filter(**{lookup: value}).exists()
+    return JsonResponse({
+        "available": not exists,
+        "message": f"{label} is already used by another agent." if exists else f"{label} is available.",
+    })
 
 def parse_indian_date(value):
     value = (value or "").strip()
@@ -1334,6 +1385,11 @@ def create_agent(request):
         bank = request.POST.get("bank", "").strip()
         agentPrinterCode = request.POST.get("agentPrinterCode", "").strip()
         subscription_period = request.POST.get("subscription_period", "").strip()
+
+        duplicate_error = _agent_duplicate_error(username, email, mobile)
+        if duplicate_error:
+            messages.error(request, duplicate_error)
+            return redirect('agents')
 
         if not date_joined_str:
             raise ValueError("date_joined is required and must be a valid date")
@@ -1370,14 +1426,18 @@ def create_agent(request):
 
         a.license_end_date = license_end_date
 
-        a.save()
-
-        SubscriptionHistory.objects.create(
-            agent=a,
-            subscription_date=date_joined,
-            subscription_period=subscription_period,
-            license_end_date=license_end_date
-        )
+        try:
+            with transaction.atomic():
+                a.save()
+                SubscriptionHistory.objects.create(
+                    agent=a,
+                    subscription_date=date_joined,
+                    subscription_period=subscription_period,
+                    license_end_date=license_end_date
+                )
+        except IntegrityError:
+            messages.error(request, "Username, email, and mobile number must each be unique.")
+            return redirect('agents')
 
         messages.success(request, "Agent created successfully.")
         return redirect('agents')
@@ -1410,16 +1470,21 @@ def update_agent(request, agent_id):
         print("in update action inside post")
         try:
             # Read POST values into local vars first
-            first_name = request.POST.get("first_name")
-            last_name = request.POST.get("last_name")
-            username = request.POST.get("username")
-            email = request.POST.get("email")
-            mobile = request.POST.get("mobile")
+            first_name = request.POST.get("first_name", "").strip()
+            last_name = request.POST.get("last_name", "").strip()
+            username = request.POST.get("username", "").strip()
+            email = request.POST.get("email", "").strip()
+            mobile = request.POST.get("mobile", "").strip()
             password = request.POST.get("password")
             date_joined_str = request.POST.get("date_joined")
             bank = request.POST.get("bank")
             agentPrinterCode = request.POST.get("agentPrinterCode")
             subscription_period = request.POST.get("subscription_period")
+
+            duplicate_error = _agent_duplicate_error(username, email, mobile, exclude_id=a.pk)
+            if duplicate_error:
+                messages.error(request, duplicate_error)
+                return redirect('agents')
 
             # assign basic fields
             a.first_name = first_name
@@ -1482,7 +1547,12 @@ def update_agent(request, agent_id):
             #     # If no base date, clear or leave unchanged — here we leave unchanged
             #     pass
 
-            a.save()
+            try:
+                with transaction.atomic():
+                    a.save()
+            except IntegrityError:
+                messages.error(request, "Username, email, and mobile number must each be unique.")
+                return redirect('agents')
             messages.success(request, "Agent updated successfully.")
             return redirect('agents')
 
